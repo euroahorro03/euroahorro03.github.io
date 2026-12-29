@@ -1,0 +1,4845 @@
+{
+  "updated": "2026-12-29T13:47:59+00:00",
+  "zone": "Online · Mercadona Madrid (mad1), Dia España (es-default) y Ahorramas Madrid",
+  "sources": [
+    {
+      "storeId": "mercadona",
+      "name": "Mercadona",
+      "url": "https://github.com/ruvelro/opencesta/releases/tag/prices-2026-12-29"
+    },
+    {
+      "storeId": "dia",
+      "name": "Dia",
+      "url": "https://github.com/ruvelro/opencesta/releases/tag/prices-2026-12-29"
+    },
+    {
+      "storeId": "ahorramas",
+      "name": "Ahorramas",
+      "url": "https://github.com/ruvelro/opencesta/releases/tag/prices-2026-12-29"
+    }
+  ],
+  "items": [
+    {
+      "id": "leche-entera",
+      "name": "Leche entera Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 129,
+          "pack": 1000,
+          "label": "Leche entera Asturiana",
+          "url": "https://tienda.mercadona.es/product/10617/leche-entera-asturiana-brick"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 96,
+          "pack": 1000,
+          "label": "Leche entera Hacendado",
+          "url": "https://tienda.mercadona.es/product/10380/leche-entera-hacendado-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 129,
+          "pack": 1000,
+          "label": "Leche entera Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/16065"
+        },
+        {
+          "storeId": "dia",
+          "price": 96,
+          "pack": 1000,
+          "label": "Leche entera Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/608",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 129,
+          "pack": 1000,
+          "label": "Leche Asturiana 1l entera",
+          "url": "https://www.ahorramas.com/leche-asturiana-1l-entera-46422.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 96,
+          "pack": 1000,
+          "label": "Leche entera Alipende 1L",
+          "url": "https://www.ahorramas.com/leche-entera-alipende-1l-70864.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "arroz-redondo",
+      "name": "Arroz redondo SOS",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 188,
+          "pack": 1000,
+          "label": "Arroz redondo SOS",
+          "url": "https://tienda.mercadona.es/product/5024/arroz-redondo-sos-paquete"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 115,
+          "pack": 1000,
+          "label": "Arroz redondo Hacendado",
+          "url": "https://tienda.mercadona.es/product/5044/arroz-redondo-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 188,
+          "pack": 1000,
+          "label": "Arroz redondo SOS 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/21415"
+        },
+        {
+          "storeId": "dia",
+          "price": 115,
+          "pack": 1000,
+          "label": "Arroz extra Dia Arrozona 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/151",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 188,
+          "pack": 1000,
+          "label": "Arroz Sos 1kg granza",
+          "url": "https://www.ahorramas.com/arroz-sos-1kg-granza-56601.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 115,
+          "pack": 1000,
+          "label": "Arroz Alipende 1kg redondo",
+          "url": "https://www.ahorramas.com/arroz-alipende-1kg-redondo-69384.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "cafe-nescafe",
+      "name": "Café soluble natural Nescafé",
+      "category": "Desayuno",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 795,
+          "pack": 200,
+          "label": "Café soluble natural Nescafé classic",
+          "url": "https://tienda.mercadona.es/product/11136/cafe-soluble-natural-nescafe-classic-tarro"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 390,
+          "pack": 200,
+          "label": "Café soluble Classic Hacendado",
+          "url": "https://tienda.mercadona.es/product/22163/cafe-soluble-classic-hacendado-bote",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 809,
+          "pack": 200,
+          "label": "Café soluble natural Nescafé 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/234"
+        },
+        {
+          "storeId": "dia",
+          "price": 390,
+          "pack": 200,
+          "label": "Café soluble clásico Dia Cafetería 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/34615",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 695,
+          "pack": 200,
+          "label": "Café soluble Nescafé natural 200g",
+          "url": "https://www.ahorramas.com/cafe-soluble-nescafe-natural-200g-61601.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 390,
+          "pack": 200,
+          "label": "Café soluble Alipende 200g",
+          "url": "https://www.ahorramas.com/cafe-soluble-alipende-200g-46068.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "caldo-pollo",
+      "name": "Caldo de pollo Gallina Blanca",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 230,
+          "pack": 1000,
+          "label": "Caldo de pollo casero Gallina Blanca",
+          "url": "https://tienda.mercadona.es/product/7024/caldo-pollo-casero-gallina-blanca-brick"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 70,
+          "pack": 1000,
+          "label": "Caldo de pollo Hacendado",
+          "url": "https://tienda.mercadona.es/product/7313/caldo-pollo-hacendado-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 230,
+          "pack": 1000,
+          "label": "Caldo de pollo Gallina Blanca 1 L",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/150913"
+        },
+        {
+          "storeId": "dia",
+          "price": 75,
+          "pack": 1000,
+          "label": "Caldo de pollo Dia Al Punto 1 L",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/314927",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 230,
+          "pack": 1000,
+          "label": "Caldo casero Gallina Blanca 1l pollo 100% natural",
+          "url": "https://www.ahorramas.com/caldo-casero-gallina-blanca-1l-pollo-100-natural-29420.html"
+        }
+      ]
+    },
+    {
+      "id": "fabada-litoral",
+      "name": "Fabada asturiana Litoral",
+      "category": "Despensa",
+      "size": 420,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 260,
+          "pack": 420,
+          "label": "Fabada asturiana Litoral",
+          "url": "https://tienda.mercadona.es/product/22726/fabada-asturiana-litoral-bote"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 145,
+          "pack": 420,
+          "label": "Fabada Hacendado",
+          "url": "https://tienda.mercadona.es/product/35590/fabada-hacendado-bote",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 265,
+          "pack": 420,
+          "label": "Fabada asturiana Litoral 420 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/603"
+        },
+        {
+          "storeId": "dia",
+          "price": 145,
+          "pack": 435,
+          "label": "Fabada asturiana Dia Al Punto 435 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/47840",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 260,
+          "pack": 420,
+          "label": "Fabada Asturiana Litoral 420g",
+          "url": "https://www.ahorramas.com/fabada-asturiana-litoral--420g-476.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 145,
+          "pack": 435,
+          "label": "Fabada asturiana sin gluten Alipende 435g",
+          "url": "https://www.ahorramas.com/fabada-asturiana-sin-gluten-alipende-435g-52033.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "oreo-mini",
+      "name": "Galletas Mini Oreo",
+      "category": "Desayuno",
+      "size": 160,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 150,
+          "pack": 160,
+          "label": "Mini galletas Oreo",
+          "url": "https://tienda.mercadona.es/product/14030/galletas-mini-oreo-lu-caja"
+        },
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 160,
+          "label": "Oreo mini 160 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/36798"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 195,
+          "pack": 160,
+          "label": "Galleta Oreo 160g mini",
+          "url": "https://www.ahorramas.com/galleta-oreo-160g-mini-80197.html"
+        }
+      ]
+    },
+    {
+      "id": "nutella",
+      "name": "Crema de cacao y avellanas Nutella",
+      "category": "Desayuno",
+      "size": 350,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 400,
+          "pack": 350,
+          "label": "Crema al cacao con avellanas Nutella",
+          "url": "https://tienda.mercadona.es/product/67409/crema-cacao-con-avellanas-nutella-tarro"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 235,
+          "pack": 400,
+          "label": "Crema de avellanas y cacao Hacendado",
+          "url": "https://tienda.mercadona.es/product/11630/crema-avellanas-cacao-hacendado-bote",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 399,
+          "pack": 350,
+          "label": "Nutella 350 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/49869"
+        },
+        {
+          "storeId": "dia",
+          "price": 223,
+          "pack": 380,
+          "label": "Crema de avellanas y cacao Dia Temptation 380 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/301463",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 399,
+          "pack": 350,
+          "label": "Crema de cacao y avellanas Nutella 350g",
+          "url": "https://www.ahorramas.com/crema-de-cacao-y-avellanas-nutella-350g-68676.html"
+        }
+      ]
+    },
+    {
+      "id": "aceite-oliva-ve",
+      "name": "Aceite de oliva virgen extra Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 400,
+          "pack": 1000,
+          "label": "Aceite de oliva virgen extra Hacendado",
+          "url": "https://tienda.mercadona.es/product/4740/aceite-oliva-virgen-extra-hacendado-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 400,
+          "pack": 1000,
+          "label": "Aceite de oliva virgen extra Dia La Almazara del Olivar 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/112529",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 400,
+          "pack": 1000,
+          "label": "Aceite oliva virgen extra Alipende 1l",
+          "url": "https://www.ahorramas.com/aceite-oliva-virgen-extra-alipende-1l-84577.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "zanahorias",
+      "name": "Zanahorias",
+      "category": "Fruta y verdura",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 120,
+          "pack": 1000,
+          "label": "Zanahorias",
+          "url": "https://tienda.mercadona.es/product/69586/zanahorias-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 119,
+          "pack": 1000,
+          "label": "Zanahoria 1 Kg",
+          "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/11421"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 119,
+          "pack": 1000,
+          "label": "Zanahoria 1kg",
+          "url": "https://www.ahorramas.com/zanahoria-1kg-68717.html"
+        }
+      ]
+    },
+    {
+      "id": "huevos-camperos",
+      "name": "Huevos camperos Pazo de Vilane",
+      "category": "Lácteos y huevos",
+      "size": 12,
+      "unit": "ud",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 335,
+          "pack": 12,
+          "label": "Huevos de gallinas camperas",
+          "url": "https://tienda.mercadona.es/product/15768/huevos-gallinas-camperas-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 469,
+          "pack": 12,
+          "label": "Huevos camperos Pazo de Vilane 12 unidades",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/241893"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 469,
+          "pack": 12,
+          "label": "Huevos camperos Pazo de Vilane 12 unidades",
+          "url": "https://www.ahorramas.com/huevos-camperos-pazo-de-vilane-12-unidades-42483.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 335,
+          "pack": 12,
+          "label": "Huevos camperos Alipende 12 unidades",
+          "url": "https://www.ahorramas.com/huevos-camperos-alipende-12-unidades-42845.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "leche-semi",
+      "name": "Leche semidesnatada Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 117,
+          "pack": 1000,
+          "label": "Leche semidesnatada Asturiana",
+          "url": "https://tienda.mercadona.es/product/10712/leche-semidesnatada-asturiana-brick"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 83,
+          "pack": 1000,
+          "label": "Leche semidesnatada Hacendado",
+          "url": "https://tienda.mercadona.es/product/10382/leche-semidesnatada-hacendado-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 117,
+          "pack": 1000,
+          "label": "Leche semidesnatada Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/17548"
+        },
+        {
+          "storeId": "dia",
+          "price": 83,
+          "pack": 1000,
+          "label": "Leche semidesnatada Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/504",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 117,
+          "pack": 1000,
+          "label": "Leche Asturiana 1l semidesnatada",
+          "url": "https://www.ahorramas.com/leche-asturiana-1l-semidesnatada-46423.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 83,
+          "pack": 1000,
+          "label": "Leche semidesnatada Alipende 1L",
+          "url": "https://www.ahorramas.com/leche-semidesnatada-alipende-1l-70865.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "leche-desnatada",
+      "name": "Leche desnatada Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 113,
+          "pack": 1000,
+          "label": "Leche desnatada Asturiana",
+          "url": "https://tienda.mercadona.es/product/10801/leche-desnatada-asturiana-brick"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 81,
+          "pack": 1000,
+          "label": "Leche desnatada Hacendado",
+          "url": "https://tienda.mercadona.es/product/10384/leche-desnatada-hacendado-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 113,
+          "pack": 1000,
+          "label": "Leche desnatada Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/16066"
+        },
+        {
+          "storeId": "dia",
+          "price": 81,
+          "pack": 1000,
+          "label": "Leche desnatada Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/607",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 113,
+          "pack": 1000,
+          "label": "Leche Asturiana 1l desnatada",
+          "url": "https://www.ahorramas.com/leche-asturiana-1l-desnatada-46424.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 81,
+          "pack": 1000,
+          "label": "Leche desnatada Alipende 1L",
+          "url": "https://www.ahorramas.com/leche-desnatada-alipende-1l-70866.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "puleva-omega",
+      "name": "Bebida láctea Puleva Omega 3",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 189,
+          "pack": 1000,
+          "label": "Bebida láctea Omega 3 Puleva con leche desnatada",
+          "url": "https://tienda.mercadona.es/product/10884/bebida-lactea-omega-3-puleva-con-leche-desnatada-brick"
+        },
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 1000,
+          "label": "Leche desnatada omega 3 Puleva 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/30052"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 189,
+          "pack": 1000,
+          "label": "Bebida láctea Puleva omega3 1l",
+          "url": "https://www.ahorramas.com/bebida-lactea-puleva-omega3-1l-53802.html"
+        }
+      ]
+    },
+    {
+      "id": "puleva-nueces",
+      "name": "Bebida láctea Puleva Omega 3 con nueces",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 195,
+          "pack": 1000,
+          "label": "Bebida láctea Omega 3 Puleva con nueces y leche desnatada",
+          "url": "https://tienda.mercadona.es/product/10282/bebida-lactea-omega-3-puleva-con-nueces-leche-desnatada-brick"
+        },
+        {
+          "storeId": "dia",
+          "price": 195,
+          "pack": 1000,
+          "label": "Bebida láctea omega 3 con nueces Puleva 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/121677"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 195,
+          "pack": 1000,
+          "label": "Bebida láctea Puleva omega3 1l nueces",
+          "url": "https://www.ahorramas.com/bebida-lactea-puleva-omega3-1l-nueces-82656.html"
+        }
+      ]
+    },
+    {
+      "id": "mantequilla",
+      "name": "Mantequilla Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 195,
+          "pack": 250,
+          "label": "Mantequilla sin sal añadida Hacendado",
+          "url": "https://tienda.mercadona.es/product/20716/mantequilla-sin-sal-anadida-hacendado-pastilla",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 373,
+          "pack": 250,
+          "label": "Mantequilla Asturiana 250 g",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/53766"
+        },
+        {
+          "storeId": "dia",
+          "price": 205,
+          "pack": 250,
+          "label": "Mantequilla sin sal Dia Láctea 250 g",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/268201",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 389,
+          "pack": 250,
+          "label": "Mantequilla Asturiana 250g",
+          "url": "https://www.ahorramas.com/mantequilla-asturiana-250g-42158.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 195,
+          "pack": 250,
+          "label": "Mantequilla Alipende 250g pastilla",
+          "url": "https://www.ahorramas.com/mantequilla-alipende-250g-pastilla-49516.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "queso-untar",
+      "name": "Queso de untar Philadelphia Original",
+      "category": "Lácteos y huevos",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 195,
+          "pack": 270,
+          "label": "Queso untar original Philadelphia",
+          "url": "https://tienda.mercadona.es/product/51073/queso-untar-original-philadelphia-tarrina"
+        },
+        {
+          "storeId": "dia",
+          "price": 289,
+          "pack": 250,
+          "label": "Philadelphia original 250 g",
+          "url": "https://www.dia.es/quesos/untable-y-en-porciones/p/45247"
+        },
+        {
+          "storeId": "dia",
+          "price": 379,
+          "pack": 350,
+          "label": "Philadelphia original 350 g",
+          "url": "https://www.dia.es/quesos/untable-y-en-porciones/p/189086"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 230,
+          "pack": 200,
+          "label": "Queso de untar original Philadelphia 200g",
+          "url": "https://www.ahorramas.com/queso-de-untar-original-philadelphia-200g-77655.html"
+        }
+      ]
+    },
+    {
+      "id": "queso-untar-light",
+      "name": "Queso de untar Philadelphia Light",
+      "category": "Lácteos y huevos",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 195,
+          "pack": 270,
+          "label": "Queso untar light Philadelphia",
+          "url": "https://tienda.mercadona.es/product/51079/queso-untar-light-philadelphia-tarrina"
+        },
+        {
+          "storeId": "dia",
+          "price": 290,
+          "pack": 250,
+          "label": "Philadelphia light 250 g",
+          "url": "https://www.dia.es/quesos/untable-y-en-porciones/p/46047"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 230,
+          "pack": 200,
+          "label": "Queso de untar light Philadelphia 200g",
+          "url": "https://www.ahorramas.com/queso-de-untar-light-philadelphia-200g-77656.html"
+        }
+      ]
+    },
+    {
+      "id": "huevos-m",
+      "name": "Huevos medianos M de Mercadona",
+      "category": "Lácteos y huevos",
+      "size": 12,
+      "unit": "ud",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 285,
+          "pack": 12,
+          "label": "Huevos medianos M",
+          "url": "https://tienda.mercadona.es/product/31505/huevos-medianos-m-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 285,
+          "pack": 12,
+          "label": "Huevos medianos M de gallinas criadas en suelo Dia 12 unidades",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/274010",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 285,
+          "pack": 12,
+          "label": "Huevos de gallinas sueltas en el gallinero Alipende 12u \"clase m\"",
+          "url": "https://www.ahorramas.com/huevos-de-gallinas-sueltas-en-el-gallinero-alipende-12u-clase-m-31204.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "huevos-l",
+      "name": "Huevos grandes L de Mercadona",
+      "category": "Lácteos y huevos",
+      "size": 12,
+      "unit": "ud",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 305,
+          "pack": 12,
+          "label": "Huevos grandes L",
+          "url": "https://tienda.mercadona.es/product/31504/huevos-grandes-l-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 305,
+          "pack": 12,
+          "label": "Huevos grandes L de gallinas criadas en suelo Dia 12 unidades",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/306230",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 305,
+          "pack": 12,
+          "label": "Huevos de gallinas sueltas en el gallinero Alipende 12u \"clase l\"",
+          "url": "https://www.ahorramas.com/huevos-de-gallinas-sueltas-en-el-gallinero-alipende-12u-clase-l-34649.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "caldo-verduras",
+      "name": "Caldo de verduras Gallina Blanca",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 180,
+          "pack": 1000,
+          "label": "Caldo de verduras casero Gallina blanca",
+          "url": "https://tienda.mercadona.es/product/18480/caldo-verduras-casero-gallina-blanca-brik"
+        },
+        {
+          "storeId": "dia",
+          "price": 180,
+          "pack": 1000,
+          "label": "Caldo de verduras Gallina Blanca 1 L",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/189160"
+        },
+        {
+          "storeId": "dia",
+          "price": 95,
+          "pack": 1000,
+          "label": "Caldo de verduras Dia Al Punto 1 L",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/314924",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 180,
+          "pack": 1000,
+          "label": "Caldo casero Gallina Blanca 1l verduras 100% natural",
+          "url": "https://www.ahorramas.com/caldo-casero-gallina-blanca-1l-verduras-100-natural-3496.html"
+        }
+      ]
+    },
+    {
+      "id": "sopa-pollo",
+      "name": "Sopa de pollo con fideos Gallina Blanca",
+      "category": "Despensa",
+      "size": 71,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 85,
+          "pack": 71,
+          "label": "Sopa de pollo Gallina Blanca con fideos finos",
+          "url": "https://tienda.mercadona.es/product/8044/sopa-pollo-gallina-blanca-con-fideos-finos"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 55,
+          "pack": 72,
+          "label": "Sopa de pollo Hacendado con fideos finos",
+          "url": "https://tienda.mercadona.es/product/11646/sopa-pollo-hacendado-con-fideos-finos",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 85,
+          "pack": 71,
+          "label": "Sopa de pollo con fideos Gallina Blanca 71 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/530"
+        },
+        {
+          "storeId": "dia",
+          "price": 55,
+          "pack": 71,
+          "label": "Sopa de pollo con fideos Dia Al Punto 71 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/295312",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 85,
+          "pack": 71,
+          "label": "Sopa Gallina Blanca 71g pollo con fideos finos",
+          "url": "https://www.ahorramas.com/sopa-gallina-blanca-71g-pollo-con-fideos-finos-228.html"
+        }
+      ]
+    },
+    {
+      "id": "tomate-hida",
+      "name": "Tomate frito casero Hida",
+      "category": "Despensa",
+      "size": 340,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 120,
+          "pack": 380,
+          "label": "Tomate frito estilo casero Hacendado",
+          "url": "https://tienda.mercadona.es/product/17153/tomate-frito-estilo-casero-hacendado-con-aceite-oliva-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 157,
+          "pack": 340,
+          "label": "Tomate frito estilo casero Hida 340 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/101722"
+        },
+        {
+          "storeId": "dia",
+          "price": 120,
+          "pack": 350,
+          "label": "Tomate frito casero Dia Vegecampo 350 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/45500",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 135,
+          "pack": 340,
+          "label": "Tomate frito Hida 340g estilo casero",
+          "url": "https://www.ahorramas.com/tomate-frito-hida-340g-estilo-casero-82960.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 150,
+          "pack": 350,
+          "label": "Tomate frito estilo casero sin gluten Alipende 350g",
+          "url": "https://www.ahorramas.com/tomate-frito-estilo-casero-sin-gluten-alipende-350g-69248.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "concentrado-hida",
+      "name": "Tomate doble concentrado Hida",
+      "category": "Despensa",
+      "size": 170,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 149,
+          "pack": 170,
+          "label": "Tomate doble concentrado Hida 170 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/241206"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 140,
+          "pack": 170,
+          "label": "Tomate Hida bote 170g doble concentrado",
+          "url": "https://www.ahorramas.com/tomate-hida-bote-170g-doble-concentrado-24259.html"
+        }
+      ]
+    },
+    {
+      "id": "tomate-triturado",
+      "name": "Tomate triturado Hacendado",
+      "category": "Despensa",
+      "size": 400,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 55,
+          "pack": 400,
+          "label": "Tomate triturado Hacendado",
+          "url": "https://tienda.mercadona.es/product/16044/tomate-triturado-hacendado-freir-bote"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 100,
+          "pack": 800,
+          "label": "Tomate triturado Hacendado",
+          "url": "https://tienda.mercadona.es/product/16043/tomate-triturado-hacendado-freir-bote"
+        },
+        {
+          "storeId": "dia",
+          "price": 55,
+          "pack": 400,
+          "label": "Tomate triturado Dia Vegecampo 400 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/326",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 100,
+          "pack": 800,
+          "label": "Tomate triturado Dia Vegecampo 800 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/13105",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "tomate-frito",
+      "name": "Tomate frito Hacendado",
+      "category": "Despensa",
+      "size": 560,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 90,
+          "pack": 560,
+          "label": "Tomate frito Hacendado",
+          "url": "https://tienda.mercadona.es/product/17108/tomate-frito-hacendado-tarro"
+        },
+        {
+          "storeId": "dia",
+          "price": 89,
+          "pack": 550,
+          "label": "Tomate frito Dia Vegecampo 550 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/10677",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 88,
+          "pack": 550,
+          "label": "Tomate frito origen nacional sin gluten Alipende 550g",
+          "url": "https://www.ahorramas.com/tomate-frito-origen-nacional-sin-gluten-alipende-550g-69293.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "aceite-girasol",
+      "name": "Aceite de girasol Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 185,
+          "pack": 1000,
+          "label": "Aceite de girasol refinado 0,2º Hacendado",
+          "url": "https://tienda.mercadona.es/product/4040/aceite-girasol-refinado-02o-hacendado-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 185,
+          "pack": 1000,
+          "label": "Aceite refinado de girasol Diasol 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/101",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 185,
+          "pack": 1000,
+          "label": "Aceite de girasol Alipende 1l",
+          "url": "https://www.ahorramas.com/aceite-de-girasol-alipende-1l--84581.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "arroz-largo",
+      "name": "Arroz largo Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 120,
+          "pack": 1000,
+          "label": "Arroz largo Hacendado",
+          "url": "https://tienda.mercadona.es/product/5063/arroz-largo-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 120,
+          "pack": 1000,
+          "label": "Arroz largo Dia Arrozona 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/5873",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 120,
+          "pack": 1000,
+          "label": "Arroz Alipende 1kg largo",
+          "url": "https://www.ahorramas.com/arroz-alipende-1kg-largo-67686.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "arroz-basmati",
+      "name": "Arroz basmati Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 210,
+          "pack": 1000,
+          "label": "Arroz basmati aromático Hacendado",
+          "url": "https://tienda.mercadona.es/product/5002/arroz-basmati-aromatico-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 210,
+          "pack": 1000,
+          "label": "Arroz basmati Dia Selección Mundial 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/53397",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 210,
+          "pack": 1000,
+          "label": "Arroz Alipende 1kg basmati",
+          "url": "https://www.ahorramas.com/arroz-alipende-1kg-basmati-84670.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "harina",
+      "name": "Harina de trigo Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 75,
+          "pack": 1000,
+          "label": "Harina de trigo Hacendado",
+          "url": "https://tienda.mercadona.es/product/29100/harina-trigo-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 72,
+          "pack": 1000,
+          "label": "Harina de trigo El Molino de Dia 1 Kg",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/505",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 72,
+          "pack": 1000,
+          "label": "Harina de trigo Alipende 1kg",
+          "url": "https://www.ahorramas.com/harina-de-trigo-alipende-1kg-68517.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "harina-integral",
+      "name": "Harina integral de trigo Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 95,
+          "pack": 1000,
+          "label": "Harina integral de trigo Hacendado",
+          "url": "https://tienda.mercadona.es/product/29134/harina-integral-trigo-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 89,
+          "pack": 1000,
+          "label": "Harina de trigo integral El Molino de Dia 1 Kg",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/303732",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 90,
+          "pack": 1000,
+          "label": "Harina de trigo integral Alipende 1kg",
+          "url": "https://www.ahorramas.com/harina-de-trigo-integral-alipende-1kg-73758.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "espaguetis",
+      "name": "Espaguetis Hacendado",
+      "category": "Despensa",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 85,
+          "pack": 500,
+          "label": "Spaghetti Hacendado",
+          "url": "https://tienda.mercadona.es/product/6331/spaghetti-hacendado-paquete"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 120,
+          "pack": 1000,
+          "label": "Spaghetti Hacendado",
+          "url": "https://tienda.mercadona.es/product/6245/spaghetti-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 85,
+          "pack": 500,
+          "label": "Espagueti Dia Al Diante 500 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/520",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 120,
+          "pack": 1000,
+          "label": "Espagueti Dia Al Diante 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/52208",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 85,
+          "pack": 500,
+          "label": "Spaghetti Alipende 500g",
+          "url": "https://www.ahorramas.com/spaghetti-alipende-500g-49928.html",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 120,
+          "pack": 1000,
+          "label": "Spaghetti Alipende 1kg",
+          "url": "https://www.ahorramas.com/spaghetti-alipende-1kg-73146.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "macarrones",
+      "name": "Macarrones Hacendado",
+      "category": "Despensa",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 85,
+          "pack": 500,
+          "label": "Macarrón Hacendado",
+          "url": "https://tienda.mercadona.es/product/6326/macarron-hacendado-paquete"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 120,
+          "pack": 1000,
+          "label": "Macarrón Hacendado",
+          "url": "https://tienda.mercadona.es/product/6250/macarron-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 85,
+          "pack": 500,
+          "label": "Macarrones Dia Al Diante 500 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/518",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 120,
+          "pack": 1000,
+          "label": "Macarrones Dia Al Diante 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas-secas/p/50973",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 179,
+          "pack": 500,
+          "label": "Macarrones Garofalo 500g",
+          "url": "https://www.ahorramas.com/macarrones-garofalo-500g-15908.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "lentejas",
+      "name": "Lentejas pardinas Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 175,
+          "pack": 1000,
+          "label": "Lenteja pardina Hacendado",
+          "url": "https://tienda.mercadona.es/product/5330/lenteja-pardina-hacendado-categoria-extra-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 175,
+          "pack": 1000,
+          "label": "Lentejas pardinas Dia Vegecampo 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/158",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 175,
+          "pack": 1000,
+          "label": "Lenteja Alipende 1kg pardina",
+          "url": "https://www.ahorramas.com/lenteja-alipende-1kg-pardina-77272.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "garbanzos",
+      "name": "Garbanzos secos Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 215,
+          "pack": 1000,
+          "label": "Garbanzo Hacendado",
+          "url": "https://tienda.mercadona.es/product/5214/garbanzo-hacendado-categoria-extra-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 1000,
+          "label": "Garbanzos Dia Vegecampo 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/155",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 215,
+          "pack": 1000,
+          "label": "Garbanzo Alipende 1kg",
+          "url": "https://www.ahorramas.com/garbanzo-alipende-1kg-77269.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "garbanzo-pedrosillano",
+      "name": "Garbanzos pedrosillanos Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 190,
+          "pack": 1000,
+          "label": "Garbanzo pedrosillano Hacendado",
+          "url": "https://tienda.mercadona.es/product/5202/garbanzo-pedrosillano-hacendado-categoria-extra-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 190,
+          "pack": 1000,
+          "label": "Garbanzos pedrosillanos Dia Vegecampo 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/194830",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 190,
+          "pack": 1000,
+          "label": "Garbanzo Alipende 1kg pedrosillano",
+          "url": "https://www.ahorramas.com/garbanzo-alipende-1kg-pedrosillano-77530.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "sal",
+      "name": "Sal fina Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 45,
+          "pack": 1000,
+          "label": "Sal fina Hacendado",
+          "url": "https://tienda.mercadona.es/product/19731/sal-fina-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 45,
+          "pack": 1000,
+          "label": "Sal fina Dia 1 Kg",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/419",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 45,
+          "pack": 1000,
+          "label": "Sal Alipende 1kg mesa",
+          "url": "https://www.ahorramas.com/sal-alipende-1kg-mesa-78990.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "azucar",
+      "name": "Azúcar blanco Azucarera",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 85,
+          "pack": 1000,
+          "label": "Azúcar blanco Hacendado",
+          "url": "https://tienda.mercadona.es/product/19897/azucar-blanco-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 102,
+          "pack": 1000,
+          "label": "Azúcar blanco Azucarera 1 Kg",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/178"
+        },
+        {
+          "storeId": "dia",
+          "price": 90,
+          "pack": 1000,
+          "label": "Azúcar blanco Dia 1 Kg",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/81798",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 85,
+          "pack": 1000,
+          "label": "Azúcar blanco Azucarera 1kg",
+          "url": "https://www.ahorramas.com/azucar-blanco-azucarera-1kg-54770.html"
+        }
+      ]
+    },
+    {
+      "id": "cafe-descafeinado",
+      "name": "Café soluble descafeinado Nescafé",
+      "category": "Desayuno",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 795,
+          "pack": 200,
+          "label": "Café soluble descafeinado Nescafé classic",
+          "url": "https://tienda.mercadona.es/product/11101/cafe-soluble-descafeinado-nescafe-classic-tarro"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 440,
+          "pack": 200,
+          "label": "Café soluble descafeinado Hacendado",
+          "url": "https://tienda.mercadona.es/product/22164/cafe-soluble-descafeinado-hacendado-bote",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 809,
+          "pack": 200,
+          "label": "Café soluble descafeinado Nescafé 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/233"
+        },
+        {
+          "storeId": "dia",
+          "price": 440,
+          "pack": 200,
+          "label": "Café soluble descafeinado Dia Cafetería 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/230",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 695,
+          "pack": 200,
+          "label": "Café soluble descafeinado Nescafé 200g",
+          "url": "https://www.ahorramas.com/cafe-soluble-descafeinado-nescafe-200g-61602.html"
+        }
+      ]
+    },
+    {
+      "id": "colacao",
+      "name": "Cacao soluble ColaCao Original",
+      "category": "Desayuno",
+      "size": 383,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 500,
+          "pack": 383,
+          "label": "Cacao soluble ColaCao original",
+          "url": "https://tienda.mercadona.es/product/13019/cacao-soluble-colacao-original-bote"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 280,
+          "pack": 500,
+          "label": "Cacao soluble Hacendado",
+          "url": "https://tienda.mercadona.es/product/13038/cacao-soluble-hacendado-bote",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 500,
+          "pack": 383,
+          "label": "ColaCao 383 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/64150"
+        },
+        {
+          "storeId": "dia",
+          "price": 279,
+          "pack": 500,
+          "label": "Cacao soluble Dia Temptation 500 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/237",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 499,
+          "pack": 383,
+          "label": "Cacao Colacao 383g",
+          "url": "https://www.ahorramas.com/cacao-colacao-383g-60035.html"
+        }
+      ]
+    },
+    {
+      "id": "colacao-familiar",
+      "name": "Cacao soluble ColaCao Original familiar",
+      "category": "Desayuno",
+      "size": 760,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 700,
+          "pack": 760,
+          "label": "Cacao soluble ColaCao original",
+          "url": "https://tienda.mercadona.es/product/13021/cacao-soluble-colacao-original-bote"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 490,
+          "pack": 1000,
+          "label": "Cacao soluble Hacendado",
+          "url": "https://tienda.mercadona.es/product/13037/cacao-soluble-hacendado-bote",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 700,
+          "pack": 760,
+          "label": "ColaCao 760 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/161437"
+        },
+        {
+          "storeId": "dia",
+          "price": 441,
+          "pack": 900,
+          "label": "Cacao soluble Dia Temptation 900 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/238",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 699,
+          "pack": 760,
+          "label": "Cacao Colacao 760g",
+          "url": "https://www.ahorramas.com/cacao-colacao-760g-59329.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 439,
+          "pack": 900,
+          "label": "Cacao soluble sin gluten Alipende 900g",
+          "url": "https://www.ahorramas.com/cacao-soluble-sin-gluten-alipende-900g-84915.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "nesquik",
+      "name": "Cacao instantáneo Nesquik",
+      "category": "Desayuno",
+      "size": 390,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 405,
+          "pack": 390,
+          "label": "Cacao soluble instantáneo Nesquik",
+          "url": "https://tienda.mercadona.es/product/13216/cacao-soluble-instantaneo-nesquik-bote"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 280,
+          "pack": 500,
+          "label": "Cacao soluble instantáneo Hacendado",
+          "url": "https://tienda.mercadona.es/product/8914/cacao-soluble-instantaneo-hacendado-bote",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 405,
+          "pack": 390,
+          "label": "Nesquik 390 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/204"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 405,
+          "pack": 390,
+          "label": "Cacao en polvo instantáneo Nesquik 390g",
+          "url": "https://www.ahorramas.com/cacao-en-polvo-instantaneo-nesquik-390g-1278.html"
+        }
+      ]
+    },
+    {
+      "id": "corn-flakes",
+      "name": "Cereales Corn Flakes Kellogg's",
+      "category": "Desayuno",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 300,
+          "pack": 500,
+          "label": "Cereales copos de maíz Corn Flakes Kellogg's",
+          "url": "https://tienda.mercadona.es/product/9210/cereales-copos-maiz-corn-flakes-kelloggs-caja"
+        },
+        {
+          "storeId": "dia",
+          "price": 300,
+          "pack": 500,
+          "label": "Cereales corn flakes Kellogg's 500 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/19372"
+        },
+        {
+          "storeId": "dia",
+          "price": 149,
+          "pack": 500,
+          "label": "Cereales corn flakes Gran Dia 500 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/66956",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 300,
+          "pack": 500,
+          "label": "Cereales copos de maíz kellogg's 500g Corn Flakes",
+          "url": "https://www.ahorramas.com/cereales-copos-de-maiz-kelloggs-500g-corn-flakes-11341.html"
+        }
+      ]
+    },
+    {
+      "id": "choco-krispies",
+      "name": "Cereales Choco Krispies Kellogg's",
+      "category": "Desayuno",
+      "size": 420,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 365,
+          "pack": 420,
+          "label": "Cereales de arroz inflado Choco Krispies Kellogg's con chocolate",
+          "url": "https://tienda.mercadona.es/product/35987/cereales-arroz-inflado-choco-krispies-kelloggs-con-chocolate-caja"
+        },
+        {
+          "storeId": "dia",
+          "price": 365,
+          "pack": 420,
+          "label": "Cereales Choco Krispies Kellogg's 420 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/130840"
+        }
+      ]
+    },
+    {
+      "id": "pan-bimbo",
+      "name": "Pan de molde blanco Bimbo",
+      "category": "Panadería",
+      "size": 700,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 115,
+          "pack": 820,
+          "label": "Pan de molde blanco familiar Hacendado",
+          "url": "https://tienda.mercadona.es/product/83867/pan-molde-blanco-familiar-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 259,
+          "pack": 700,
+          "label": "Pan de molde blanco Bimbo 700 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/29778"
+        },
+        {
+          "storeId": "dia",
+          "price": 115,
+          "pack": 820,
+          "label": "Pan de molde blanco El Molino de Dia 820 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/77955",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 229,
+          "pack": 700,
+          "label": "Pan de molde Bimbo 700g familiar",
+          "url": "https://www.ahorramas.com/pan-de-molde-bimbo-700g-familiar-31622.html"
+        }
+      ]
+    },
+    {
+      "id": "pan-sin-corteza",
+      "name": "Pan de molde sin corteza Bimbo",
+      "category": "Panadería",
+      "size": 450,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 105,
+          "pack": 450,
+          "label": "Pan de molde blanco sin corteza Hacendado",
+          "url": "https://tienda.mercadona.es/product/82322/pan-molde-blanco-sin-corteza-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 105,
+          "pack": 450,
+          "label": "Pan de molde blanco sin corteza El Molino de Dia 450 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/48666",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 189,
+          "pack": 450,
+          "label": "Pan de molde sin corteza Bimbo 450 g",
+          "url": "https://www.ahorramas.com/pan-de-molde-sin-corteza-bimbo-450-g-54398.html"
+        }
+      ]
+    },
+    {
+      "id": "pan-integral",
+      "name": "Pan de molde integral sin corteza Hacendado",
+      "category": "Panadería",
+      "size": 450,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 110,
+          "pack": 450,
+          "label": "Pan de molde 100% integral sin corteza Hacendado",
+          "url": "https://tienda.mercadona.es/product/23643/pan-molde-100-integral-sin-corteza-hacendado-0-azucares-anadidos-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 110,
+          "pack": 450,
+          "label": "Pan de molde trigo integral sin corteza El Molino de Dia 450 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/74397",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 110,
+          "pack": 450,
+          "label": "Pan de molde integral sin corteza Alipende 450g",
+          "url": "https://www.ahorramas.com/pan-de-molde-integral-sin-corteza-alipende-450g-50417.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "patatas",
+      "name": "Patatas",
+      "category": "Fruta y verdura",
+      "size": 3000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 420,
+          "pack": 3000,
+          "label": "Patatas",
+          "url": "https://tienda.mercadona.es/product/69166/patatas-malla"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 430,
+          "pack": 5000,
+          "label": "Patatas",
+          "url": "https://tienda.mercadona.es/product/69099/patatas-malla"
+        },
+        {
+          "storeId": "dia",
+          "price": 449,
+          "pack": 4000,
+          "label": "Patatas 4 Kg",
+          "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/296356"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 420,
+          "pack": 3000,
+          "label": "Patata malla 3kg",
+          "url": "https://www.ahorramas.com/patata-malla-3kg-21192.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 430,
+          "pack": 5000,
+          "label": "Patata malla 5kg",
+          "url": "https://www.ahorramas.com/patata-malla-5kg-68080.html"
+        }
+      ]
+    },
+    {
+      "id": "cebollas",
+      "name": "Cebollas",
+      "category": "Fruta y verdura",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 140,
+          "pack": 1000,
+          "label": "Cebollas",
+          "url": "https://tienda.mercadona.es/product/69089/cebollas-malla"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 280,
+          "pack": 2000,
+          "label": "Cebollas",
+          "url": "https://tienda.mercadona.es/product/69079/cebollas-malla"
+        },
+        {
+          "storeId": "dia",
+          "price": 69,
+          "pack": 1000,
+          "label": "Cebolla malla 1 kg",
+          "url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/11459"
+        },
+        {
+          "storeId": "dia",
+          "price": 229,
+          "pack": 1500,
+          "label": "Cebolla malla 1.5 Kg",
+          "url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/193474"
+        }
+      ]
+    },
+    {
+      "id": "naranjas",
+      "name": "Naranjas de mesa",
+      "category": "Fruta y verdura",
+      "size": 2000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 420,
+          "pack": 3000,
+          "label": "Naranjas",
+          "url": "https://tienda.mercadona.es/product/3277/naranjas-malla",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 2000,
+          "label": "Naranja de mesa malla 2 Kg",
+          "url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/11467"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 435,
+          "pack": 3000,
+          "label": "Naranja de mesa malla 3kg",
+          "url": "https://www.ahorramas.com/naranja-de-mesa-malla-3kg-68728.html"
+        }
+      ]
+    },
+    {
+      "id": "limones",
+      "name": "Limones",
+      "category": "Fruta y verdura",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 190,
+          "pack": 1000,
+          "label": "Limones",
+          "url": "https://tienda.mercadona.es/product/3236/limones-malla"
+        },
+        {
+          "storeId": "dia",
+          "price": 125,
+          "pack": 750,
+          "label": "Limones malla 750 g",
+          "url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/11463"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 189,
+          "pack": 1000,
+          "label": "Limon malla 1kg",
+          "url": "https://www.ahorramas.com/limon-malla-1kg-68730.html"
+        }
+      ]
+    },
+    {
+      "id": "guisantes",
+      "name": "Guisantes finos congelados Hacendado",
+      "category": "Congelados",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 155,
+          "pack": 1000,
+          "label": "Guisante fino Hacendado ultracongelado",
+          "url": "https://tienda.mercadona.es/product/61215/guisante-fino-hacendado-ultracongelado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 155,
+          "pack": 1000,
+          "label": "Guisantes finos Dia Vegecampo 1 Kg",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/263266",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "brocoli",
+      "name": "Brócoli congelado Hacendado",
+      "category": "Congelados",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 180,
+          "pack": 1000,
+          "label": "Brócoli Hacendado ultracongelado",
+          "url": "https://tienda.mercadona.es/product/61261/brocoli-hacendado-ultracongelado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 179,
+          "pack": 900,
+          "label": "Brócoli Dia Vegecampo 900 g",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/264185",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 180,
+          "pack": 1000,
+          "label": "Brócoli Alipende 1kg",
+          "url": "https://www.ahorramas.com/brocoli-alipende-1kg-84341.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "agua-bezoya",
+      "name": "Agua mineral Bezoya",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 77,
+          "pack": 1500,
+          "label": "Agua mineral grande Bezoya",
+          "url": "https://tienda.mercadona.es/product/27230/agua-mineral-grande-bezoya-mineralizacion-muy-debil-botella"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 27,
+          "pack": 1500,
+          "label": "Agua mineral grande Aguadoy",
+          "url": "https://tienda.mercadona.es/product/28472/agua-mineral-grande-aguadoy-mineralizacion-debil-botella",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 77,
+          "pack": 1500,
+          "label": "Agua mineral Bezoya 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/44302"
+        },
+        {
+          "storeId": "dia",
+          "price": 27,
+          "pack": 1500,
+          "label": "Agua mineral Dia 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/26995",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 77,
+          "pack": 1500,
+          "label": "Agua Bezoya 1,5l",
+          "url": "https://www.ahorramas.com/agua-bezoya-15l-66273.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 27,
+          "pack": 1500,
+          "label": "Agua Fuente Primavera 1,5l",
+          "url": "https://www.ahorramas.com/agua-fuente-primavera-15l-39853.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "agua-aquarel",
+      "name": "Agua mineral Nestlé Aquarel",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 64,
+          "pack": 1500,
+          "label": "Agua mineral grande Nestlé Aquarel",
+          "url": "https://tienda.mercadona.es/product/27232/agua-mineral-grande-nestle-aquarel-mineralizacion-muy-debil-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 64,
+          "pack": 1500,
+          "label": "Agua mineral Aquarel 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/38301"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 64,
+          "pack": 1500,
+          "label": "Agua mineral natural Nestlé Aquarel botella 1,5 l",
+          "url": "https://www.ahorramas.com/agua-mineral-natural-nestle-aquarel-botella-15-l-52028.html"
+        }
+      ]
+    },
+    {
+      "id": "agua-solan",
+      "name": "Agua mineral Solán de Cabras",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 85,
+          "pack": 1500,
+          "label": "Agua mineral grande Solán de Cabras",
+          "url": "https://tienda.mercadona.es/product/27356/agua-mineral-grande-solan-cabras-mineralizacion-debil-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 85,
+          "pack": 1500,
+          "label": "Agua mineral Solán de Cabras 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/56684"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 85,
+          "pack": 1500,
+          "label": "Agua Solán de Cabras 1,5l azul",
+          "url": "https://www.ahorramas.com/agua-solan-de-cabras-15l-azul-83933.html"
+        }
+      ]
+    },
+    {
+      "id": "agua-vichy",
+      "name": "Agua con gas Vichy Catalán",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 165,
+          "pack": 1000,
+          "label": "Agua mineral con gas grande Vichy Catalan",
+          "url": "https://tienda.mercadona.es/product/27213/agua-mineral-con-gas-grande-vichy-catalan-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 165,
+          "pack": 1000,
+          "label": "Agua mineral con gas Vichy Catalán 1 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/683"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 165,
+          "pack": 1000,
+          "label": "Agua con gas botella de cristal Vichy Catalán 1L",
+          "url": "https://www.ahorramas.com/agua-con-gas-botella-de-cristal-vichy-catalan-1l-43730.html"
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola Original",
+      "category": "Bebidas",
+      "size": 2000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 219,
+          "pack": 2000,
+          "label": "Refresco Coca-Cola",
+          "url": "https://tienda.mercadona.es/product/27342/refresco-coca-cola-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 227,
+          "pack": 2000,
+          "label": "Coca-Cola 2 L",
+          "url": "https://www.dia.es/agua-y-refrescos/cola/p/659"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 219,
+          "pack": 2000,
+          "label": "Refresco Coca-Cola Sabor Original 2l Botella",
+          "url": "https://www.ahorramas.com/refresco-coca-cola-sabor-original-2l-botella-77458.html"
+        }
+      ]
+    },
+    {
+      "id": "coca-cola-zero",
+      "name": "Coca-Cola Zero Azúcar",
+      "category": "Bebidas",
+      "size": 2000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 219,
+          "pack": 2000,
+          "label": "Refresco Coca-Cola zero azúcar",
+          "url": "https://tienda.mercadona.es/product/27445/refresco-coca-cola-zero-azucar-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 227,
+          "pack": 2000,
+          "label": "Coca-Cola zero azúcar 2 L",
+          "url": "https://www.dia.es/agua-y-refrescos/cola/p/28236"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 219,
+          "pack": 2000,
+          "label": "Refresco cola Coca-Cola botella 2l zero azúcar",
+          "url": "https://www.ahorramas.com/refresco-cola-coca-cola-botella-2l-zero-azucar-77498.html"
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite lima limón",
+      "category": "Bebidas",
+      "size": 2000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 139,
+          "pack": 2000,
+          "label": "Refresco lima limón Sprite",
+          "url": "https://tienda.mercadona.es/product/26990/refresco-lima-limon-sprite-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 169,
+          "pack": 2000,
+          "label": "Sprite 2 L",
+          "url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/112325"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 139,
+          "pack": 2000,
+          "label": "Refresco de lima-limón Sprite botella 2l",
+          "url": "https://www.ahorramas.com/refresco-de-lima-limon-sprite-botella-2l-77446.html"
+        }
+      ]
+    },
+    {
+      "id": "fanta-naranja",
+      "name": "Fanta naranja",
+      "category": "Bebidas",
+      "size": 2000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 199,
+          "pack": 2000,
+          "label": "Refresco Fanta naranja",
+          "url": "https://tienda.mercadona.es/product/27508/refresco-fanta-naranja-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 2000,
+          "label": "Fanta de naranja 2 L",
+          "url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/685"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 199,
+          "pack": 2000,
+          "label": "Refresco naranja Fanta botella 2l",
+          "url": "https://www.ahorramas.com/refresco-naranja-fanta-botella-2l-70679.html"
+        }
+      ]
+    },
+    {
+      "id": "aquarius-naranja",
+      "name": "Aquarius naranja",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 200,
+          "pack": 1500,
+          "label": "Bebida isotónica naranja Aquarius",
+          "url": "https://tienda.mercadona.es/product/29609/bebida-isotonica-naranja-aquarius-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 220,
+          "pack": 1500,
+          "label": "Aquarius de naranja 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/117445"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 200,
+          "pack": 1500,
+          "label": "Refresco Aquarius 1,5L Naranja",
+          "url": "https://www.ahorramas.com/refresco-aquarius-15l-naranja-82245.html"
+        }
+      ]
+    },
+    {
+      "id": "tonica",
+      "name": "Tónica Schweppes Original",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 199,
+          "pack": 1000,
+          "label": "Tónica original Schweppes",
+          "url": "https://tienda.mercadona.es/product/16461/tonica-original-schweppes-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 1000,
+          "label": "Tónica Schweppes 1 L",
+          "url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/72661"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 160,
+          "pack": 1000,
+          "label": "Tónica Schweppes botella 1l original",
+          "url": "https://www.ahorramas.com/tonica-schweppes-botella-1l-original-79435.html"
+        }
+      ]
+    },
+    {
+      "id": "uvas-blancas",
+      "name": "Uvas blancas sin semillas",
+      "category": "Fruta y verdura",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 255,
+          "pack": 600,
+          "label": "Uva blanca sin semillas",
+          "url": "https://tienda.mercadona.es/product/3313/uva-blanca-sin-semillas-bandeja"
+        },
+        {
+          "storeId": "dia",
+          "price": 250,
+          "pack": 500,
+          "label": "Uva blanca sin semilla bandeja 500 g",
+          "url": "https://www.dia.es/frutas/platanos-y-uvas/p/2672"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 215,
+          "pack": 500,
+          "label": "Uva blanca sin semilla bandeja 500g",
+          "url": "https://www.ahorramas.com/uva-blanca-sin-semilla-bandeja-500g-23726.html"
+        }
+      ]
+    },
+    {
+      "id": "uvas-rojas",
+      "name": "Uvas rojas sin semillas",
+      "category": "Fruta y verdura",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 336,
+          "pack": 600,
+          "label": "Uva roja sin semillas",
+          "url": "https://tienda.mercadona.es/product/3321/uva-roja-sin-semillas-bandeja"
+        },
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 500,
+          "label": "Uva roja sin semilla bandeja 500 g",
+          "url": "https://www.dia.es/frutas/platanos-y-uvas/p/265910"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 279,
+          "pack": 500,
+          "label": "Uva roja sin semillas bandeja 500g",
+          "url": "https://www.ahorramas.com/uva-roja-sin-semillas-bandeja-500g-43690.html"
+        }
+      ]
+    },
+    {
+      "id": "frambuesas",
+      "name": "Frambuesas",
+      "category": "Fruta y verdura",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 316,
+          "pack": 200,
+          "label": "Frambuesas",
+          "url": "https://tienda.mercadona.es/product/5500/frambuesa-bandeja"
+        },
+        {
+          "storeId": "dia",
+          "price": 289,
+          "pack": 170,
+          "label": "Frambuesa 170 g",
+          "url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/312715"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 259,
+          "pack": 125,
+          "label": "Frambuesa 125g",
+          "url": "https://www.ahorramas.com/frambuesa-125g-68827.html"
+        }
+      ]
+    },
+    {
+      "id": "arandanos",
+      "name": "Arándanos",
+      "category": "Fruta y verdura",
+      "size": 225,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 320,
+          "pack": 225,
+          "label": "Arándanos",
+          "url": "https://tienda.mercadona.es/product/5501/arandanos-vaso"
+        },
+        {
+          "storeId": "dia",
+          "price": 399,
+          "pack": 225,
+          "label": "Arándanos 225 g",
+          "url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/197478"
+        },
+        {
+          "storeId": "dia",
+          "price": 679,
+          "pack": 450,
+          "label": "Arándanos 450 g",
+          "url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/312711"
+        }
+      ]
+    },
+    {
+      "id": "ajo-morado",
+      "name": "Ajos morados",
+      "category": "Fruta y verdura",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 170,
+          "pack": 250,
+          "label": "Ajos morados",
+          "url": "https://tienda.mercadona.es/product/69297/ajos-morados-malla"
+        },
+        {
+          "storeId": "dia",
+          "price": 169,
+          "pack": 250,
+          "label": "Ajos malla 250 g",
+          "url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/17653",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 179,
+          "pack": 250,
+          "label": "Ajo morado 250g",
+          "url": "https://www.ahorramas.com/ajo-morado-250g-68719.html"
+        }
+      ]
+    },
+    {
+      "id": "pimiento-tricolor",
+      "name": "Pimientos tricolor",
+      "category": "Fruta y verdura",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 500,
+          "label": "Pimientos tricolor 500 g",
+          "url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/102283"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 279,
+          "pack": 500,
+          "label": "Pimiento tricolor 500g",
+          "url": "https://www.ahorramas.com/pimiento-tricolor-500g-61711.html"
+        }
+      ]
+    },
+    {
+      "id": "tomate-cherry",
+      "name": "Tomates cherry",
+      "category": "Fruta y verdura",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 220,
+          "pack": 500,
+          "label": "Tomates cherry",
+          "url": "https://tienda.mercadona.es/product/69990/tomates-cherry-bandeja"
+        },
+        {
+          "storeId": "dia",
+          "price": 149,
+          "pack": 250,
+          "label": "Tomates cherry pera bandeja 250 g",
+          "url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/161628",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 259,
+          "pack": 500,
+          "label": "Tomate cherry bandeja 500g",
+          "url": "https://www.ahorramas.com/tomate-cherry-bandeja-500g-25561.html"
+        }
+      ]
+    },
+    {
+      "id": "champi-blanco",
+      "name": "Champiñones blancos",
+      "category": "Fruta y verdura",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 156,
+          "pack": 300,
+          "label": "Champiñones blancos",
+          "url": "https://tienda.mercadona.es/product/26951/champinon-blanco-bandeja"
+        },
+        {
+          "storeId": "dia",
+          "price": 111,
+          "pack": 250,
+          "label": "Champiñón entero bandeja 250 g",
+          "url": "https://www.dia.es/verduras/setas-y-champinones/p/271527",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "rucula",
+      "name": "Rúcula lavada de Mercadona",
+      "category": "Fruta y verdura",
+      "size": 50,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 85,
+          "pack": 50,
+          "label": "Rúcula lavada",
+          "url": "https://tienda.mercadona.es/product/69753/rucula-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 99,
+          "pack": 50,
+          "label": "Rúcula Dia Vegecampo 50 g",
+          "url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/212745",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "espinacas",
+      "name": "Espinacas frescas de Mercadona",
+      "category": "Fruta y verdura",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 130,
+          "pack": 300,
+          "label": "Espinacas cortadas y lavadas",
+          "url": "https://tienda.mercadona.es/product/69730/espinacas-cortadas-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 149,
+          "pack": 250,
+          "label": "Espinacas Dia Vegecampo 250 g",
+          "url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/105301",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 139,
+          "pack": 300,
+          "label": "Espinaca bolsa Alipende 300g",
+          "url": "https://www.ahorramas.com/espinaca-bolsa-alipende-300g-72384.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "salmon-ahumado",
+      "name": "Salmón ahumado Hacendado",
+      "category": "Pescado",
+      "size": 100,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 370,
+          "pack": 100,
+          "label": "Salmón ahumado Hacendado",
+          "url": "https://tienda.mercadona.es/product/53444/salmon-ahumado-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 369,
+          "pack": 100,
+          "label": "Salmón ahumado noruego Dia Selección Mundial 100 g",
+          "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/263686",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "salmon-dados",
+      "name": "Dados de salmón ahumado Skandia",
+      "category": "Pescado",
+      "size": 100,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 380,
+          "pack": 100,
+          "label": "Taquitos de salmón ahumado Hacendado",
+          "url": "https://tienda.mercadona.es/product/22612/taquitos-salmon-ahumado-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 399,
+          "pack": 100,
+          "label": "Salmón ahumado en dados Skandia 100 g",
+          "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308085"
+        }
+      ]
+    },
+    {
+      "id": "sardinas-albo",
+      "name": "Sardinas en aceite de oliva Albo",
+      "category": "Pescado",
+      "size": 85,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 289,
+          "pack": 85,
+          "label": "Sardinas en aceite de oliva Albo 85 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/137118"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 275,
+          "pack": 85,
+          "label": "Sardinas Albo 85g en aceite de oliva",
+          "url": "https://www.ahorramas.com/sardinas-albo-85g-en-aceite-de-oliva-9423.html"
+        }
+      ]
+    },
+    {
+      "id": "merluza-corazones",
+      "name": "Corazones de merluza Pescanova",
+      "category": "Congelados",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 786,
+          "pack": 500,
+          "label": "Corazones de merluza Pescanova 500 g",
+          "url": "https://www.dia.es/pescados-y-mariscos/congelado/p/69088"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 699,
+          "pack": 500,
+          "label": "Corazón filete merluza Pescanova 500g sin piel",
+          "url": "https://www.ahorramas.com/corazon-filete-merluza-pescanova-500g-sin-piel-55932.html"
+        }
+      ]
+    },
+    {
+      "id": "empanadillas",
+      "name": "Empanadillas de atún La Cocinera",
+      "category": "Congelados",
+      "size": 312,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 190,
+          "pack": 500,
+          "label": "Empanadillas de atún Hacendado ultracongeladas",
+          "url": "https://tienda.mercadona.es/product/63407/empanadillas-atun-hacendado-ultracongeladas-caja",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 524,
+          "pack": 312,
+          "label": "Empanadillas de atún MSC La Cocinera 312 g",
+          "url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/912"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 495,
+          "pack": 312,
+          "label": "Empanadillas La Cocinera 312g atún",
+          "url": "https://www.ahorramas.com/empanadillas-la-cocinera-312g-atun-69506.html"
+        }
+      ]
+    },
+    {
+      "id": "patatas-gajo",
+      "name": "Patatas gajo rústicas McCain",
+      "category": "Congelados",
+      "size": 750,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 160,
+          "pack": 750,
+          "label": "Patatas prefritas gajo Hacendado ultracongeladas",
+          "url": "https://tienda.mercadona.es/product/61416/patatas-prefritas-gajo-hacendado-ultracongeladas-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 375,
+          "pack": 750,
+          "label": "Patatas gajo rústicas McCain 750 g",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/250786"
+        },
+        {
+          "storeId": "dia",
+          "price": 165,
+          "pack": 750,
+          "label": "Patatas gajo Dia Patatas Unidas 750 g",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/262685",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 299,
+          "pack": 750,
+          "label": "Patatas fritas gajo McCain 750g rustic",
+          "url": "https://www.ahorramas.com/patatas-fritas-gajo-mccain-750g-rustic-27034.html"
+        }
+      ]
+    },
+    {
+      "id": "patatas-tradicion",
+      "name": "Patatas fritas Tradition McCain",
+      "category": "Congelados",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 379,
+          "pack": 1000,
+          "label": "Patatas fritas tradicionales McCain 1 Kg",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/194709"
+        },
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 1000,
+          "label": "Patatas corte clásico Dia Patatas Unidas 1 Kg",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/262861",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 399,
+          "pack": 1000,
+          "label": "Patatas fritas McCain 1kg Tradition",
+          "url": "https://www.ahorramas.com/patatas-fritas-mccain-1kg-tradition-55313.html"
+        }
+      ]
+    },
+    {
+      "id": "fresas-congeladas",
+      "name": "Fresas congeladas Hacendado",
+      "category": "Congelados",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 190,
+          "pack": 300,
+          "label": "Fresas enteras Hacendado ultracongeladas",
+          "url": "https://tienda.mercadona.es/product/61092/fresas-enteras-hacendado-ultracongeladas-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 300,
+          "label": "Fresas congeladas Dia Fruticampo 300 g",
+          "url": "https://www.dia.es/frutas/frutas-congeladas/p/305810",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "pollo-asado",
+      "name": "Tiras de pechuga de pollo asado La Pila",
+      "category": "Charcutería",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 225,
+          "pack": 140,
+          "label": "Tiras de pechuga de pollo 99% Hacendado",
+          "url": "https://tienda.mercadona.es/product/56661/tiras-pechuga-pollo-natural-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 125,
+          "label": "Tiras de pechuga de pollo asado La pila 125 g",
+          "url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/105462"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 225,
+          "pack": 125,
+          "label": "Tiras de pechuga de pollo asado La Pila 125g",
+          "url": "https://www.ahorramas.com/tiras-de-pechuga-de-pollo-asado-la-pila-125g-76521.html"
+        }
+      ]
+    },
+    {
+      "id": "jamon-cocido",
+      "name": "Jamón cocido extra Hacendado en lonchas",
+      "category": "Charcutería",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 200,
+          "pack": 200,
+          "label": "Jamón cocido extra Hacendado finas lonchas",
+          "url": "https://tienda.mercadona.es/product/60329/jamon-cocido-extra-hacendado-finas-lonchas-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 269,
+          "pack": 250,
+          "label": "Jamón cocido extra 90% Dia Nuestra Alacena 250 g",
+          "url": "https://www.dia.es/charcuteria/jamon-cocido/p/312880",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 215,
+          "pack": 250,
+          "label": "Jamón cocido calidad extra Alipende 250g en lonchas",
+          "url": "https://www.ahorramas.com/jamon-cocido-calidad-extra-alipende-250g-en-lonchas-82084.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "jamon-serrano",
+      "name": "Jamón serrano extrafino Incarlopsa",
+      "category": "Charcutería",
+      "size": 120,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 245,
+          "pack": 120,
+          "label": "Jamón serrano Incarlopsa lonchas extrafinas",
+          "url": "https://tienda.mercadona.es/product/59151/jamon-serrano-incarlopsa-lonchas-extrafinas-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 245,
+          "pack": 120,
+          "label": "Jamón serrano lonchas extrafinas Dia Nuestra Alacena 120 g",
+          "url": "https://www.dia.es/charcuteria/jamon-serrano/p/274053",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "pechuga-pavo",
+      "name": "Pechuga de pavo Hacendado 92 %",
+      "category": "Charcutería",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 285,
+          "pack": 200,
+          "label": "Pechuga de pavo 92% Hacendado lonchas",
+          "url": "https://tienda.mercadona.es/product/5710/pechuga-pavo-92-hacendado-lonchas-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 225,
+          "pack": 120,
+          "label": "Pechuga de pavo 92% Dia Nuestra Alacena 120 g",
+          "url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/273965",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "chorizo-picante",
+      "name": "Chorizo picante extra Hacendado",
+      "category": "Charcutería",
+      "size": 280,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 249,
+          "pack": 280,
+          "label": "Chorizo picante extra Hacendado",
+          "url": "https://tienda.mercadona.es/product/54210/chorizo-picante-extra-hacendado-pieza"
+        },
+        {
+          "storeId": "dia",
+          "price": 240,
+          "pack": 270,
+          "label": "Chorizo extra picante Dia Nuestra Alacena 270 g",
+          "url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273977",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 249,
+          "pack": 280,
+          "label": "Chorizo sarta picante Alipende 280g pieza",
+          "url": "https://www.ahorramas.com/chorizo-sarta-picante-alipende-280g-pieza-75281.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "chorizo-dulce",
+      "name": "Chorizo dulce extra Hacendado",
+      "category": "Charcutería",
+      "size": 280,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 249,
+          "pack": 280,
+          "label": "Chorizo dulce extra Hacendado",
+          "url": "https://tienda.mercadona.es/product/54209/chorizo-dulce-extra-hacendado-pieza"
+        },
+        {
+          "storeId": "dia",
+          "price": 240,
+          "pack": 270,
+          "label": "Chorizo extra dulce Dia Nuestra Alacena 270 g",
+          "url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273976",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "gouda",
+      "name": "Queso gouda en lonchas Hacendado",
+      "category": "Lácteos y huevos",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 205,
+          "pack": 300,
+          "label": "Queso lonchas gouda de vaca Hacendado",
+          "url": "https://tienda.mercadona.es/product/50654/queso-lonchas-gouda-vaca-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 164,
+          "pack": 240,
+          "label": "Queso gouda Dia Selección Mundial 240 g",
+          "url": "https://www.dia.es/quesos/en-lonchas/p/263231",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "mozzarella",
+      "name": "Queso mozzarella en lonchas Hacendado",
+      "category": "Lácteos y huevos",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 180,
+          "pack": 200,
+          "label": "Queso lonchas mozzarella de vaca Hacendado",
+          "url": "https://tienda.mercadona.es/product/51126/queso-lonchas-mozzarella-vaca-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 144,
+          "pack": 160,
+          "label": "Queso Mozzarella Dia Láctea 160 g",
+          "url": "https://www.dia.es/quesos/en-lonchas/p/303097",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 180,
+          "pack": 200,
+          "label": "Queso mozzarella en lonchas Alipende 200g",
+          "url": "https://www.ahorramas.com/queso-mozzarella-en-lonchas-alipende-200g-72195.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "queso-grana",
+      "name": "Grana Padano en polvo Hacendado",
+      "category": "Lácteos y huevos",
+      "size": 100,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 165,
+          "pack": 100,
+          "label": "Queso en polvo grana padano Hacendado",
+          "url": "https://tienda.mercadona.es/product/51146/queso-polvo-grana-padano-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 165,
+          "pack": 100,
+          "label": "Queso rallado Grana Padano D.O.P. Dia Selección Mundial 100 g",
+          "url": "https://www.dia.es/quesos/rallado/p/182969",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "yogur-griego",
+      "name": "Yogur griego natural Hacendado",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 210,
+          "pack": 1000,
+          "label": "Yogur griego natural Hacendado",
+          "url": "https://tienda.mercadona.es/product/20512/yogur-griego-natural-hacendado-bote"
+        },
+        {
+          "storeId": "dia",
+          "price": 210,
+          "pack": 1000,
+          "label": "Yogur griego Dia Fidias 1 Kg",
+          "url": "https://www.dia.es/yogures-y-postres/griegos/p/165956",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "margarina",
+      "name": "Margarina Tulipán Original",
+      "category": "Lácteos y huevos",
+      "size": 400,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 290,
+          "pack": 400,
+          "label": "Margarina Tulipán Original",
+          "url": "https://tienda.mercadona.es/product/86505/margarina-tulipan-original-tarrina"
+        },
+        {
+          "storeId": "dia",
+          "price": 289,
+          "pack": 400,
+          "label": "Margarina Tulipán 400 g",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/275561"
+        }
+      ]
+    },
+    {
+      "id": "semi-sin-lactosa",
+      "name": "Leche semidesnatada sin lactosa Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 94,
+          "pack": 1000,
+          "label": "Leche semidesnatada sin lactosa Hacendado",
+          "url": "https://tienda.mercadona.es/product/10722/leche-semidesnatada-sin-lactosa-hacendado-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 134,
+          "pack": 1000,
+          "label": "Leche semidesnatada sin lactosa Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/148777"
+        },
+        {
+          "storeId": "dia",
+          "price": 94,
+          "pack": 1000,
+          "label": "Leche semidesnatada sin lactosa Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/130063",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 134,
+          "pack": 1000,
+          "label": "Leche sin lactosa Asturiana 1l semidesnata",
+          "url": "https://www.ahorramas.com/leche-sin-lactosa-asturiana-1l-semidesnata-25953.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 94,
+          "pack": 1000,
+          "label": "Leche sin lactosa Alipende 1l semidesnatada",
+          "url": "https://www.ahorramas.com/leche-sin-lactosa-alipende-1l-semidesnatada-85119.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "desnatada-sin-lactosa",
+      "name": "Leche desnatada sin lactosa Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 91,
+          "pack": 1000,
+          "label": "Leche desnatada sin lactosa Hacendado",
+          "url": "https://tienda.mercadona.es/product/10731/leche-desnatada-sin-lactosa-hacendado-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 128,
+          "pack": 1000,
+          "label": "Leche desnatada sin lactosa Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/169355"
+        },
+        {
+          "storeId": "dia",
+          "price": 91,
+          "pack": 1000,
+          "label": "Leche desnatada sin lactosa Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/185450",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 128,
+          "pack": 1000,
+          "label": "Leche sin lactosa 0,0% MG Asturiana 1l desnatada",
+          "url": "https://www.ahorramas.com/leche-sin-lactosa-00-mg-asturiana-1l-desnatada-2864.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 91,
+          "pack": 1000,
+          "label": "Leche sin lactosa Alipende 1l desnatada",
+          "url": "https://www.ahorramas.com/leche-sin-lactosa-alipende-1l-desnatada-85116.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "entera-sin-lactosa",
+      "name": "Leche entera sin lactosa Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 103,
+          "pack": 1000,
+          "label": "Leche entera sin lactosa Hacendado",
+          "url": "https://tienda.mercadona.es/product/10699/leche-entera-sin-lactosa-hacendado-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 138,
+          "pack": 1000,
+          "label": "Leche entera sin lactosa Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/240523"
+        },
+        {
+          "storeId": "dia",
+          "price": 103,
+          "pack": 1000,
+          "label": "Leche entera sin lactosa Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/225278",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 103,
+          "pack": 1000,
+          "label": "Leche sin lactosa Alipende 1l entera",
+          "url": "https://www.ahorramas.com/leche-sin-lactosa-alipende-1l-entera-48681.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "bebida-avena",
+      "name": "Bebida de avena Yosoy",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 95,
+          "pack": 1000,
+          "label": "Bebida de avena Alitey",
+          "url": "https://tienda.mercadona.es/product/23912/bebida-avena-alitey-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 171,
+          "pack": 1000,
+          "label": "Bebida de avena Yosoy 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/270828"
+        },
+        {
+          "storeId": "dia",
+          "price": 95,
+          "pack": 1000,
+          "label": "Bebida de avena Dia Vegedia 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267682",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 165,
+          "pack": 1000,
+          "label": "Bebida de avena Yosoy 1l",
+          "url": "https://www.ahorramas.com/bebida-de-avena-yosoy-1l-6097.html"
+        }
+      ]
+    },
+    {
+      "id": "bebida-almendra",
+      "name": "Bebida de almendras sin azúcar Alpro",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 110,
+          "pack": 1000,
+          "label": "Bebida de almendras 0% azúcar Hacendado",
+          "url": "https://tienda.mercadona.es/product/23926/bebida-almendras-zero-hacendado-sin-azucares-sin-edulcorantes-anadidos-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 219,
+          "pack": 1000,
+          "label": "Bebida de almendras sin azúcar Alpro 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/285658"
+        },
+        {
+          "storeId": "dia",
+          "price": 149,
+          "pack": 1000,
+          "label": "Bebida de almendras 0% azúcares Dia Vegedia 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267684",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 199,
+          "pack": 1000,
+          "label": "Bebida de almendras sin azúcar Alpro 1l",
+          "url": "https://www.ahorramas.com/bebida-de-almendras-sin-azucar-alpro-1l-56293.html"
+        }
+      ]
+    },
+    {
+      "id": "bebida-soja",
+      "name": "Bebida de soja 0 % azúcar Hacendado",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 75,
+          "pack": 1000,
+          "label": "Bebida de soja 0% azúcar Hacendado",
+          "url": "https://tienda.mercadona.es/product/29314/bebida-soja-0-azucares-hacendado-brick"
+        },
+        {
+          "storeId": "dia",
+          "price": 75,
+          "pack": 1000,
+          "label": "Bebida de soja 0% azúcares Dia Vegedia 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/294323",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "zumo-tomate",
+      "name": "Zumo de tomate Granini",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 105,
+          "pack": 1000,
+          "label": "Zumo de tomate Hacendado",
+          "url": "https://tienda.mercadona.es/product/39394/zumo-tomate-hacendado-brick",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 319,
+          "pack": 1000,
+          "label": "Zumo de tomate Granini 1 L",
+          "url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/125714"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 315,
+          "pack": 1000,
+          "label": "Zumo 100% de tomate Granini 1l",
+          "url": "https://www.ahorramas.com/zumo-100-de-tomate-granini-1l-38523.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 105,
+          "pack": 1000,
+          "label": "Zumo de tomate Alipende brik 1l",
+          "url": "https://www.ahorramas.com/zumo-de-tomate-alipende-brik-1l-48021.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "pizza-quesos",
+      "name": "Pizza cuatro quesos Casa Tarradellas",
+      "category": "Refrigerados",
+      "size": 390,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 290,
+          "pack": 410,
+          "label": "Pizza 4 quesos Hacendado",
+          "url": "https://tienda.mercadona.es/product/63580/pizza-4-quesos-hacendado",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 325,
+          "pack": 390,
+          "label": "Pizza 4 quesos Casa Tarradellas 390 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/39962"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 319,
+          "pack": 390,
+          "label": "Pizza Casa Tarradellas 390g cuatro quesos",
+          "url": "https://www.ahorramas.com/pizza-casa-tarradellas-390g-cuatro-quesos-78104.html"
+        }
+      ]
+    },
+    {
+      "id": "pizza-jamon",
+      "name": "Pizza jamón y queso Casa Tarradellas",
+      "category": "Refrigerados",
+      "size": 405,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 250,
+          "pack": 415,
+          "label": "Pizza jamón y queso Hacendado",
+          "url": "https://tienda.mercadona.es/product/63581/pizza-jamon-queso-hacendado",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 325,
+          "pack": 405,
+          "label": "Pizza jamón y queso Casa Tarradellas 405 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/24712"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 319,
+          "pack": 405,
+          "label": "Pizza Casa Tarradellas 405g jamon y queso",
+          "url": "https://www.ahorramas.com/pizza-casa-tarradellas-405g-jamon-y-queso-78108.html"
+        }
+      ]
+    },
+    {
+      "id": "pizza-espinacas",
+      "name": "Pizza Spinaci Ristorante Dr. Oetker",
+      "category": "Congelados",
+      "size": 390,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 390,
+          "label": "Pizza spinaci Dr. Oetker Ristorante 390 g",
+          "url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/215666"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 395,
+          "pack": 390,
+          "label": "Pizza Ristorante Dr Oetker 390g spinaci",
+          "url": "https://www.ahorramas.com/pizza-ristorante-dr-oetker-390g-spinaci-14929.html"
+        }
+      ]
+    },
+    {
+      "id": "garbanzos-espinacas",
+      "name": "Garbanzos con espinacas Litoral",
+      "category": "Despensa",
+      "size": 425,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 236,
+          "pack": 425,
+          "label": "Garbanzos con espinacas Litoral 425 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/189861"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 215,
+          "pack": 425,
+          "label": "Garbanzos con espinacas Litoral 425g",
+          "url": "https://www.ahorramas.com/garbanzos-con-espinacas-litoral-425g-13.html"
+        }
+      ]
+    },
+    {
+      "id": "guisantes-bonduelle",
+      "name": "Guisantes extrafinos Bonduelle en tarro",
+      "category": "Despensa",
+      "size": 465,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 436,
+          "pack": 465,
+          "label": "Guisantes extra finos Bonduelle 465 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/172849"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 415,
+          "pack": 465,
+          "label": "Guisantes Bonduelle tarro de cristal 465g extra finos",
+          "url": "https://www.ahorramas.com/guisantes-bonduelle-tarro-de-cristal-465g-extra-finos-50771.html"
+        }
+      ]
+    },
+    {
+      "id": "frijoles",
+      "name": "Frijoles negros enteros La Costeña",
+      "category": "Despensa",
+      "size": 560,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 387,
+          "pack": 560,
+          "label": "Frijoles negros enteros La Costeña 560 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/188235"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 375,
+          "pack": 560,
+          "label": "Frijoles negros enteros La costeña 560g",
+          "url": "https://www.ahorramas.com/frijoles-negros-enteros-la-costena-560g-12352.html"
+        }
+      ]
+    },
+    {
+      "id": "aceitunas",
+      "name": "Aceitunas rellenas de anchoa Serpis",
+      "category": "Despensa",
+      "size": 130,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 210,
+          "pack": 130,
+          "label": "Aceitunas rellenas de anchoa Serpis 130 g",
+          "url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/125055"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 215,
+          "pack": 130,
+          "label": "Aceitunas rellenas anchoa Serpis 130g",
+          "url": "https://www.ahorramas.com/aceitunas-rellenas-anchoa-serpis-130g-51693.html"
+        }
+      ]
+    },
+    {
+      "id": "crema-knorr",
+      "name": "Crema de zanahoria, calabaza y guisantes Knorr",
+      "category": "Despensa",
+      "size": 500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 272,
+          "pack": 500,
+          "label": "Crema de zanahoria, calabaza y guisantes Knorr 500 ml",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/261928"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 260,
+          "pack": 500,
+          "label": "Crema con calabaza zanahoria y guisantes Knorr 500ml",
+          "url": "https://www.ahorramas.com/crema-con-calabaza-zanahoria-y-guisantes-knorr-500ml-74525.html"
+        }
+      ]
+    },
+    {
+      "id": "arroz-vaporizado",
+      "name": "Arroz vaporizado Brillante",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 155,
+          "pack": 1000,
+          "label": "Arroz vaporizado Hacendado",
+          "url": "https://tienda.mercadona.es/product/5020/arroz-vaporizado-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 1000,
+          "label": "Arroz vaporizado Brillante 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/28055"
+        },
+        {
+          "storeId": "dia",
+          "price": 155,
+          "pack": 1000,
+          "label": "Arroz vaporizado Dia Arrozona 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/28809",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 198,
+          "pack": 1000,
+          "label": "Arroz Brillante 1kg vaporizado",
+          "url": "https://www.ahorramas.com/arroz-brillante-1kg-vaporizado-69945.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 155,
+          "pack": 1000,
+          "label": "Arroz Alipende 1kg vaporizado",
+          "url": "https://www.ahorramas.com/arroz-alipende-1kg-vaporizado-67685.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "pasta-margaritas",
+      "name": "Margaritas con tomate y espinacas Gallo",
+      "category": "Despensa",
+      "size": 450,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 160,
+          "pack": 450,
+          "label": "Margaritas con tomate y espinacas Gallo 450 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/162393"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 159,
+          "pack": 450,
+          "label": "Margaritas Gallo 450g ensaladas con tomate y espinacas",
+          "url": "https://www.ahorramas.com/margaritas-gallo-450g-ensaladas-con-tomate-y-espinacas-42144.html"
+        }
+      ]
+    },
+    {
+      "id": "fideo-gallo",
+      "name": "Fideos n.º 4 Gallo",
+      "category": "Despensa",
+      "size": 450,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 125,
+          "pack": 450,
+          "label": "Fideo N.º 4 Gallo 450 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/139628"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 120,
+          "pack": 450,
+          "label": "Fideo Gallo 450g nº4",
+          "url": "https://www.ahorramas.com/fideo-gallo-450g-n4-30376.html"
+        }
+      ]
+    },
+    {
+      "id": "aove-carbonell",
+      "name": "Aceite de oliva virgen extra Carbonell",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 725,
+          "pack": 1000,
+          "label": "Aceite de oliva virgen extra Carbonell 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/70791"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 489,
+          "pack": 1000,
+          "label": "Aceite de oliva virgen extra Carbonell 1l",
+          "url": "https://www.ahorramas.com/aceite-de-oliva-virgen-extra-carbonell-1l-68940.html"
+        }
+      ]
+    },
+    {
+      "id": "aceite-suave",
+      "name": "Aceite de oliva suave Carbonell",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 350,
+          "pack": 1000,
+          "label": "Aceite de oliva 0,4º Hacendado",
+          "url": "https://tienda.mercadona.es/product/4240/aceite-oliva-04o-hacendado-botella",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 575,
+          "pack": 1000,
+          "label": "Aceite de oliva suave Carbonell 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/100"
+        },
+        {
+          "storeId": "dia",
+          "price": 350,
+          "pack": 1000,
+          "label": "Aceite de oliva suave Dia La Almazara del Olivar 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/104",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 399,
+          "pack": 1000,
+          "label": "Aceite de oliva Carbonell 1l 0,4º",
+          "url": "https://www.ahorramas.com/aceite-de-oliva-carbonell-1l-04-38496.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 350,
+          "pack": 1000,
+          "label": "Aceite de oliva Alipende 1l 0,4º",
+          "url": "https://www.ahorramas.com/aceite-de-oliva-alipende-1l-04-84584.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "aceite-intenso",
+      "name": "Aceite de oliva intenso La Masía",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 370,
+          "pack": 1000,
+          "label": "Aceite de oliva 1º Hacendado",
+          "url": "https://tienda.mercadona.es/product/4640/aceite-oliva-1o-hacendado-botella",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 449,
+          "pack": 1000,
+          "label": "Aceite de oliva intenso La masía 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/16144"
+        },
+        {
+          "storeId": "dia",
+          "price": 350,
+          "pack": 1000,
+          "label": "Aceite de oliva intenso Dia La Almazara del Olivar 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/105",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 379,
+          "pack": 1000,
+          "label": "Aceite de oliva intenso La Masía 1l",
+          "url": "https://www.ahorramas.com/aceite-de-oliva-intenso-la-masia-1l-59477.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 350,
+          "pack": 1000,
+          "label": "Aceite de oliva Alipende 1l 1º",
+          "url": "https://www.ahorramas.com/aceite-de-oliva-alipende-1l-1-84579.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "aceite-virgen",
+      "name": "Aceite de oliva virgen Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 380,
+          "pack": 1000,
+          "label": "Aceite de oliva virgen Hacendado",
+          "url": "https://tienda.mercadona.es/product/4749/aceite-oliva-virgen-hacendado-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 380,
+          "pack": 1000,
+          "label": "Aceite de oliva virgen Dia La Almazara del Olivar 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/216284",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 380,
+          "pack": 1000,
+          "label": "Aceite de oliva virgen Alipende 1l",
+          "url": "https://www.ahorramas.com/aceite-de-oliva-virgen-alipende-1l-25594.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "vinagre-manzana",
+      "name": "Vinagre de manzana Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 90,
+          "pack": 1000,
+          "label": "Vinagre de manzana Hacendado",
+          "url": "https://tienda.mercadona.es/product/4957/vinagre-manzana-hacendado-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 90,
+          "pack": 1000,
+          "label": "Vinagre de manzana Aliña tu Dia 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/84060",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 90,
+          "pack": 1000,
+          "label": "Vinagre Alipende 1l manzana",
+          "url": "https://www.ahorramas.com/vinagre-alipende-1l-manzana-83960.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "vinagre-vino",
+      "name": "Vinagre de vino blanco Hacendado",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 65,
+          "pack": 1000,
+          "label": "Vinagre de vino blanco Hacendado",
+          "url": "https://tienda.mercadona.es/product/4940/vinagre-vino-blanco-hacendado-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 65,
+          "pack": 1000,
+          "label": "Vinagre de vino blanco Aliña tu Dia 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/422",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 65,
+          "pack": 1000,
+          "label": "Vinagre Alipende 1l vino blanco",
+          "url": "https://www.ahorramas.com/vinagre-alipende-1l-vino-blanco-74920.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "mayonesa",
+      "name": "Mayonesa Hellmann's",
+      "category": "Despensa",
+      "size": 450,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 295,
+          "pack": 450,
+          "label": "Mayonesa Hellmann's",
+          "url": "https://tienda.mercadona.es/product/35840/mayonesa-hellmanns-tarro"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 120,
+          "pack": 500,
+          "label": "Mayonesa Hacendado",
+          "url": "https://tienda.mercadona.es/product/13406/mayonesa-hacendado-tarro",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 295,
+          "pack": 450,
+          "label": "Mayonesa Hellmann's 450 ml",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/101007"
+        },
+        {
+          "storeId": "dia",
+          "price": 139,
+          "pack": 450,
+          "label": "Mayonesa Dia Salseo 450 ml",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/53720",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 295,
+          "pack": 450,
+          "label": "Mayonesa Hellmann's 450ml",
+          "url": "https://www.ahorramas.com/mayonesa-hellmanns-450ml-55708.html"
+        }
+      ]
+    },
+    {
+      "id": "salsa-soja",
+      "name": "Salsa de soja Heinz",
+      "category": "Despensa",
+      "size": 150,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 120,
+          "pack": 250,
+          "label": "Salsa de Soja Hacendado",
+          "url": "https://tienda.mercadona.es/product/17360/salsa-soja-hacendado-botella",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 318,
+          "pack": 150,
+          "label": "Salsa de soja Heinz 150 ml",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/81337"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 249,
+          "pack": 150,
+          "label": "Salsa de soja Heinz 150ml",
+          "url": "https://www.ahorramas.com/salsa-de-soja-heinz-150ml--23090.html"
+        }
+      ]
+    },
+    {
+      "id": "salsa-brava",
+      "name": "Salsa brava Orlando",
+      "category": "Despensa",
+      "size": 290,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 156,
+          "pack": 290,
+          "label": "Salsa brava Orlando 290 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/247528"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 125,
+          "pack": 290,
+          "label": "Salsa Orlando barril 290g brava",
+          "url": "https://www.ahorramas.com/salsa-orlando-barril-290g-brava-15243.html"
+        }
+      ]
+    },
+    {
+      "id": "almendras",
+      "name": "Almendras naturales con piel Hacendado",
+      "category": "Frutos secos",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 230,
+          "pack": 200,
+          "label": "Almendra natural Hacendado",
+          "url": "https://tienda.mercadona.es/product/34865/almendra-natural-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 230,
+          "pack": 200,
+          "label": "Almendras al natural con piel Dia Naturmundo 200 g",
+          "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/222910",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 230,
+          "pack": 200,
+          "label": "Almendra cruda c/piel Frumesa 200g",
+          "url": "https://www.ahorramas.com/almendra-cruda-c-piel-frumesa-200g-57711.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "nueces",
+      "name": "Nueces naturales peladas Hacendado",
+      "category": "Frutos secos",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 240,
+          "pack": 200,
+          "label": "Nuez natural Hacendado pelada",
+          "url": "https://tienda.mercadona.es/product/34024/nuez-natural-hacendado-pelada-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 240,
+          "pack": 200,
+          "label": "Nueces peladas al natural Dia Naturmundo 200 g",
+          "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/214775",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "anacardos",
+      "name": "Anacardos naturales Hacendado",
+      "category": "Frutos secos",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 270,
+          "pack": 200,
+          "label": "Anacardo natural Hacendado",
+          "url": "https://tienda.mercadona.es/product/23365/anacardo-natural-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 270,
+          "pack": 200,
+          "label": "Anacardos al natural Dia Naturmundo 200 g",
+          "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/271641",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "pistachos",
+      "name": "Pistachos tostados sin sal añadida Hacendado",
+      "category": "Frutos secos",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 340,
+          "pack": 250,
+          "label": "Pistacho tostado Hacendado 0% sal añadida",
+          "url": "https://tienda.mercadona.es/product/86190/pistacho-tostado-hacendado-0-sal-anadida-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 340,
+          "pack": 250,
+          "label": "Pistachos tostados sin sal añadida Dia Naturmundo 250 g",
+          "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/271643",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 239,
+          "pack": 175,
+          "label": "Pistacho tostado s/sal Frumesa 175g",
+          "url": "https://www.ahorramas.com/pistacho-tostado-s-sal-frumesa-175g-57712.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "pan-sin-gluten",
+      "name": "Pan de molde clásico sin gluten Schär",
+      "category": "Panadería",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 251,
+          "pack": 300,
+          "label": "Pan de molde sin gluten Schär 300 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/178617"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 311,
+          "pack": 300,
+          "label": "Pan de molde sin gluten Schär 300g clásico",
+          "url": "https://www.ahorramas.com/pan-de-molde-sin-gluten-schar-300g-clasico-15963.html"
+        }
+      ]
+    },
+    {
+      "id": "pan-cereales-sin-gluten",
+      "name": "Pan de molde con cereales sin gluten Schär",
+      "category": "Panadería",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 300,
+          "label": "Pan de molde con cereales sin gluten Schär 300 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/216297"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 321,
+          "pack": 300,
+          "label": "Pan molde Schär sin gluten con cereales 300g",
+          "url": "https://www.ahorramas.com/pan-molde-schar-sin-gluten-con-cereales-300g-580.html"
+        }
+      ]
+    },
+    {
+      "id": "tortas-aceite",
+      "name": "Tortas de aceite Inés Rosales",
+      "category": "Panadería",
+      "size": 180,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 180,
+          "label": "Tortas de aceite de oliva Inés Rosales 180 g",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/136186"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 225,
+          "pack": 180,
+          "label": "Tortas de aceite Inés Rosales 180g",
+          "url": "https://www.ahorramas.com/tortas-de-aceite-ines-rosales-180g-47087.html"
+        }
+      ]
+    },
+    {
+      "id": "copos-avena",
+      "name": "Copos de avena Brüggen",
+      "category": "Desayuno",
+      "size": 800,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 130,
+          "pack": 800,
+          "label": "Copos de avena Brüggen",
+          "url": "https://tienda.mercadona.es/product/86341/copos-avena-bruggen-caja"
+        },
+        {
+          "storeId": "dia",
+          "price": 82,
+          "pack": 500,
+          "label": "Copos de avena 100% integral Gran Dia 500 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/105429",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "copos-avena-sin-gluten",
+      "name": "Copos de avena sin gluten Hacendado",
+      "category": "Desayuno",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 200,
+          "pack": 500,
+          "label": "Copos de avena sin gluten Hacendado",
+          "url": "https://tienda.mercadona.es/product/86368/copos-avena-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 239,
+          "pack": 500,
+          "label": "Copos de avena 100% integral sin gluten Gran Dia 500 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/303758",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 345,
+          "pack": 500,
+          "label": "Copos avena integrales sin gluten bio Ecocesta 500g",
+          "url": "https://www.ahorramas.com/copos-avena-integrales-sin-gluten-bio-ecocesta-500g-40536.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "galletas-maria",
+      "name": "Galletas María dorada Hacendado",
+      "category": "Desayuno",
+      "size": 800,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 135,
+          "pack": 800,
+          "label": "Galletas María dorada Hacendado",
+          "url": "https://tienda.mercadona.es/product/14132/galletas-maria-dorada-hacendado-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 135,
+          "pack": 800,
+          "label": "Galletas maría dorada Dia Galleteca 800 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/149293",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 140,
+          "pack": 800,
+          "label": "Galleta maria Alipende 800g dorada",
+          "url": "https://www.ahorramas.com/galleta-maria-alipende-800g-dorada-73362.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "galletas-principe",
+      "name": "Galletas Príncipe LU",
+      "category": "Desayuno",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 219,
+          "pack": 300,
+          "label": "Galletas Príncipe LU 300 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/18992"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 249,
+          "pack": 300,
+          "label": "Galletas de chocolate Príncipe Lu 300g",
+          "url": "https://www.ahorramas.com/galletas-de-chocolate-principe-lu-300g-7849.html"
+        }
+      ]
+    },
+    {
+      "id": "campurrianas",
+      "name": "Galletas Campurrianas Cuétara",
+      "category": "Desayuno",
+      "size": 755,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 419,
+          "pack": 755,
+          "label": "Galletas campurrianas Cuétara 755 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/458"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 399,
+          "pack": 755,
+          "label": "Galletas campurrianas Cuétara 755g",
+          "url": "https://www.ahorramas.com/galletas-campurrianas-cuetara-755g-34606.html"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-fresa",
+      "name": "Mermelada de fresas de temporada Hero",
+      "category": "Desayuno",
+      "size": 350,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 145,
+          "pack": 400,
+          "label": "Mermelada de fresa Hacendado",
+          "url": "https://tienda.mercadona.es/product/86755/mermelada-fresa-hacendado-tarro",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 282,
+          "pack": 350,
+          "label": "Mermelada de fresas de temporada Hero 350 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/161423"
+        },
+        {
+          "storeId": "dia",
+          "price": 142,
+          "pack": 390,
+          "label": "Mermelada de fresa extra Dia Fruticampo 390 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/135272",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 269,
+          "pack": 350,
+          "label": "Mermelada fresas extra de temporada Hero 350g",
+          "url": "https://www.ahorramas.com/mermelada-fresas-extra-de-temporada-hero-350g-13959.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 149,
+          "pack": 410,
+          "label": "Mermelada extra Alipende 410g fresa",
+          "url": "https://www.ahorramas.com/mermelada-extra-alipende-410g-fresa-50576.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "mermelada-melocoton",
+      "name": "Mermelada de melocotón de temporada Hero",
+      "category": "Desayuno",
+      "size": 350,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 135,
+          "pack": 440,
+          "label": "Mermelada de melocotón Hacendado",
+          "url": "https://tienda.mercadona.es/product/86684/mermelada-melocoton-hacendado-tarro",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 282,
+          "pack": 350,
+          "label": "Mermelada de melocotón de temporada Hero 350 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/161432"
+        },
+        {
+          "storeId": "dia",
+          "price": 150,
+          "pack": 390,
+          "label": "Mermelada de melocotón extra Dia Fruticampo 390 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/135271",
+          "alternative": true
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 269,
+          "pack": 350,
+          "label": "Mermelada melocotones extra de temporada Hero 350g",
+          "url": "https://www.ahorramas.com/mermelada-melocotones-extra-de-temporada-hero-350g-16786.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 135,
+          "pack": 410,
+          "label": "Mermelada extra Alipende 410g melocotón",
+          "url": "https://www.ahorramas.com/mermelada-extra-alipende-410g-melocoton-50578.html",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido",
+      "name": "Café molido natural Marcilla",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 250,
+          "pack": 250,
+          "label": "Café molido natural Hacendado",
+          "url": "https://tienda.mercadona.es/product/11172/cafe-molido-natural-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "mercadona",
+          "price": 440,
+          "pack": 500,
+          "label": "Café molido natural Hacendado",
+          "url": "https://tienda.mercadona.es/product/11178/cafe-molido-natural-hacendado-paquete",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 445,
+          "pack": 250,
+          "label": "Café molido natural Marcilla 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/151636"
+        },
+        {
+          "storeId": "dia",
+          "price": 849,
+          "pack": 500,
+          "label": "Café molido natural Marcilla 500 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/253585"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 350,
+          "pack": 250,
+          "label": "Café molido Marcilla 250g natural",
+          "url": "https://www.ahorramas.com/cafe-molido-marcilla-250g-natural-73995.html"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 680,
+          "pack": 500,
+          "label": "Café molido Marcilla 500g natural",
+          "url": "https://www.ahorramas.com/cafe-molido-marcilla-500g-natural-55646.html"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-leche",
+      "name": "Chocolate con leche Nestlé Extrafino",
+      "category": "Desayuno",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 150,
+          "pack": 125,
+          "label": "Chocolate con leche extrafino Nestlé",
+          "url": "https://tienda.mercadona.es/product/12562/chocolate-con-leche-extrafino-nestle-tableta"
+        },
+        {
+          "storeId": "mercadona",
+          "price": 110,
+          "pack": 125,
+          "label": "Chocolate con leche classic Hacendado extrafino",
+          "url": "https://tienda.mercadona.es/product/15101/chocolate-con-leche-classic-hacendado-extrafino-tableta",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 150,
+          "pack": 125,
+          "label": "Chocolate con leche Nestlé Extrafino 125 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/216"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 149,
+          "pack": 125,
+          "label": "Chocolate con leche Nestlé Extrafino 125g",
+          "url": "https://www.ahorramas.com/chocolate-con-leche-nestle-extrafino-125g-84909.html"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-negro",
+      "name": "Chocolate negro 85 % Nestlé",
+      "category": "Desayuno",
+      "size": 120,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 175,
+          "pack": 100,
+          "label": "Chocolate negro 85% cacao Hacendado",
+          "url": "https://tienda.mercadona.es/product/60722/chocolate-negro-85-cacao-hacendado-tableta",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 419,
+          "pack": 120,
+          "label": "Chocolate negro 85% cacao Nestlé Dark 120 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/267782"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 379,
+          "pack": 120,
+          "label": "Chocolate negro 85% de cacao Nestlé 120g",
+          "url": "https://www.ahorramas.com/chocolate-negro-85-de-cacao-nestle-120g-74414.html"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-blanco",
+      "name": "Chocolate blanco Nestlé Milkybar",
+      "category": "Desayuno",
+      "size": 100,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 110,
+          "pack": 100,
+          "label": "Chocolate blanco Hacendado",
+          "url": "https://tienda.mercadona.es/product/12476/chocolate-blanco-hacendado-tableta",
+          "alternative": true
+        },
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 100,
+          "label": "Chocolate blanco Nestlé Milkybar 100 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/241803"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 199,
+          "pack": 100,
+          "label": "Chocolate blanco milkybar 100g",
+          "url": "https://www.ahorramas.com/chocolate-blanco-milkybar-100g-35278.html"
+        }
+      ]
+    }
+  ]
+}
