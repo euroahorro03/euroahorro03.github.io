@@ -2,7 +2,7 @@ EuroAhorro · Licencias de terceros
 
 ----------------------------------------
 
-La licencia de DM Sans se incluye en OFL.txt.
+La licencia de DM Sans se incluye en OFL.txt. Códigos postales adaptados de GeoNames (https://download.geonames.org/export/zip/ES.zip), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Fotografías y logos de sus respectivos titulares.
 
 ----------------------------------------
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:47:59+00:00",
+  "updated": "2026-12-29T13:42:17+00:00",
   "zone": "Online · Mercadona Madrid (mad1), Dia España (es-default) y Ahorramas Madrid",
   "sources": [
     {
@@ -4838,6 +4838,1706 @@
           "pack": 100,
           "label": "Chocolate blanco milkybar 100g",
           "url": "https://www.ahorramas.com/chocolate-blanco-milkybar-100g-35278.html"
+        }
+      ]
+    },
+    {
+      "id": "tonica-zero-schweppes",
+      "name": "Tónica Zero Schweppes",
+      "category": "Bebidas",
+      "size": 330,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 96,
+          "pack": 330,
+          "label": "Tónica Zero Schweppes",
+          "url": "https://tienda.mercadona.es/product/27488/tonica-zero-calorias-schweppes-lata"
+        },
+        {
+          "storeId": "dia",
+          "price": 96,
+          "pack": 330,
+          "label": "Tónica zero Schweppes 330 ml",
+          "url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/56781"
+        }
+      ]
+    },
+    {
+      "id": "bitter-kas-sin-alcohol",
+      "name": "Bitter Kas sin alcohol",
+      "category": "Bebidas",
+      "size": 330,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 99,
+          "pack": 330,
+          "label": "Bitter Kas sin alcohol",
+          "url": "https://tienda.mercadona.es/product/28435/bitter-kas-sin-alcohol-lata"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 99,
+          "pack": 330,
+          "label": "Bitter Kas sin alcohol 330ml",
+          "url": "https://www.ahorramas.com/bitter-kas-sin-alcohol-330ml-45022.html"
+        }
+      ]
+    },
+    {
+      "id": "soja-texturizada-luengo",
+      "name": "Soja texturizada Luengo",
+      "category": "Despensa",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 270,
+          "pack": 200,
+          "label": "Soja texturizada Luengo",
+          "url": "https://tienda.mercadona.es/product/13926/soja-texturizada-luengo-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 269,
+          "pack": 200,
+          "label": "Soja texturizada Luengo 200 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/282304"
+        }
+      ]
+    },
+    {
+      "id": "placas-para-canelones-el-pavo",
+      "name": "Placas para canelones El Pavo",
+      "category": "Despensa",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 135,
+          "pack": 125,
+          "label": "Placas para canelones El Pavo",
+          "url": "https://tienda.mercadona.es/product/52889/placas-canelones-pavo-caja"
+        },
+        {
+          "storeId": "dia",
+          "price": 135,
+          "pack": 125,
+          "label": "Placas para canelones El pavo 125 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/lasana-y-canelones/p/45244"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-puro-valor-con-almendras-enteras",
+      "name": "Chocolate puro Valor con almendras enteras",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 495,
+          "pack": 250,
+          "label": "Chocolate puro Valor con almendras enteras",
+          "url": "https://tienda.mercadona.es/product/12130/chocolate-puro-valor-con-almendras-enteras-tableta"
+        },
+        {
+          "storeId": "dia",
+          "price": 495,
+          "pack": 250,
+          "label": "Chocolate puro con almendras enteras Valor 250 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/109821"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-con-leche-valor-almendras-enteras",
+      "name": "Chocolate con leche Valor almendras enteras",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 495,
+          "pack": 250,
+          "label": "Chocolate con leche Valor almendras enteras",
+          "url": "https://tienda.mercadona.es/product/12107/chocolate-con-leche-valor-almendras-enteras-tableta"
+        },
+        {
+          "storeId": "dia",
+          "price": 495,
+          "pack": 250,
+          "label": "Chocolate con leche con almendras enteras Valor 250 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/140040"
+        }
+      ]
+    },
+    {
+      "id": "tinto-de-verano-sin-alcohol-limon-don-simon",
+      "name": "Tinto de verano sin alcohol limón Don Simón",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 150,
+          "pack": 1500,
+          "label": "Tinto de verano sin alcohol limón Don Simón",
+          "url": "https://tienda.mercadona.es/product/66746/tinto-verano-00-sin-alcohol-limon-don-simon-botella"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 140,
+          "pack": 1500,
+          "label": "Tinto de verano sin alcohol Don Simón 1,5l limón",
+          "url": "https://www.ahorramas.com/tinto-de-verano-sin-alcohol-don-simon-15l-limon-81091.html"
+        }
+      ]
+    },
+    {
+      "id": "callos-preparados-de-ternera-rogusa",
+      "name": "Callos preparados de ternera Rogusa",
+      "category": "Refrigerados",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 410,
+          "pack": 500,
+          "label": "Callos preparados de ternera Rogusa",
+          "url": "https://tienda.mercadona.es/product/2179/callos-preparados-ternera-rogusa-paquete"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 410,
+          "pack": 500,
+          "label": "Callos de ternera preparados Rogusa 500g",
+          "url": "https://www.ahorramas.com/callos-de-ternera-preparados-rogusa-500g-78957.html"
+        }
+      ]
+    },
+    {
+      "id": "patatas-guarnicion",
+      "name": "Patatas guarnición",
+      "category": "Fruta y verdura",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 255,
+          "pack": 1000,
+          "label": "Patatas guarnición",
+          "url": "https://tienda.mercadona.es/product/69386/patatas-guarnicion-malla"
+        },
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 1000,
+          "label": "Patatas de guarnición 1 Kg",
+          "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/20298"
+        }
+      ]
+    },
+    {
+      "id": "huevos-de-codorniz",
+      "name": "Huevos de codorniz",
+      "category": "Lácteos y huevos",
+      "size": 18,
+      "unit": "ud",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 175,
+          "pack": 18,
+          "label": "Huevos de codorniz",
+          "url": "https://tienda.mercadona.es/product/31011/huevos-codorniz-paquete"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 175,
+          "pack": 18,
+          "label": "Huevos de codorniz 18u",
+          "url": "https://www.ahorramas.com/huevos-de-codorniz-18u-82112.html"
+        }
+      ]
+    },
+    {
+      "id": "bebida-lactea-crecimiento-y-desarrollo-puleva-max",
+      "name": "Bebida láctea crecimiento y desarrollo Puleva Max",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 179,
+          "pack": 1000,
+          "label": "Bebida láctea crecimiento y desarrollo Puleva Max",
+          "url": "https://tienda.mercadona.es/product/10723/bebida-lactea-crecimiento-desarrollo-puleva-max-3-anos-brick"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 179,
+          "pack": 1000,
+          "label": "Bebida láctea Puleva max crecimiento desarrollo 1l",
+          "url": "https://www.ahorramas.com/bebida-lactea-puleva-max-crecimiento-desarrollo-1l-74206.html"
+        }
+      ]
+    },
+    {
+      "id": "bebida-lactea-con-cereales-crecimiento-y-desarrollo-puleva-max",
+      "name": "Bebida láctea con cereales crecimiento y desarrollo Puleva Max",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 189,
+          "pack": 1000,
+          "label": "Bebida láctea con cereales crecimiento y desarrollo Puleva Max",
+          "url": "https://tienda.mercadona.es/product/10781/bebida-lactea-con-cereales-crecimiento-desarrollo-puleva-max-3-anos-brick"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 189,
+          "pack": 1000,
+          "label": "Bebida láctea Puleva max crecimiento desarrollo 1l cereales",
+          "url": "https://www.ahorramas.com/bebida-lactea-puleva-max-crecimiento-desarrollo-1l-cereales-79125.html"
+        }
+      ]
+    },
+    {
+      "id": "quitagrasas-kh-7",
+      "name": "Quitagrasas KH-7",
+      "category": "Limpieza y hogar",
+      "size": 780,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 330,
+          "pack": 780,
+          "label": "Quitagrasas KH-7",
+          "url": "https://tienda.mercadona.es/product/23801/quitagrasas-kh-7-con-pistola-botella"
+        },
+        {
+          "storeId": "dia",
+          "price": 370,
+          "pack": 780,
+          "label": "Quitagrasas KH-7 780 ml",
+          "url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/283410"
+        }
+      ]
+    },
+    {
+      "id": "masa-para-empanadillas-y-postres-buitoni",
+      "name": "Masa para empanadillas y postres Buitoni",
+      "category": "Refrigerados",
+      "size": 160,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "mercadona",
+          "price": 105,
+          "pack": 160,
+          "label": "Masa para empanadillas y postres Buitoni",
+          "url": "https://tienda.mercadona.es/product/63440/masa-empanadillas-postres-buitoni-paquete"
+        },
+        {
+          "storeId": "dia",
+          "price": 128,
+          "pack": 160,
+          "label": "Masa para empanadillas y postres Buitoni 160 g",
+          "url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/545"
+        }
+      ]
+    },
+    {
+      "id": "leche-semidesnatada-pascual",
+      "name": "Leche semidesnatada Pascual",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 135,
+          "pack": 1000,
+          "label": "Leche semidesnatada Pascual 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73677"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 139,
+          "pack": 1000,
+          "label": "Leche Pascual 1l semidesnatada",
+          "url": "https://www.ahorramas.com/leche-pascual-1l-semidesnatada-69877.html"
+        }
+      ]
+    },
+    {
+      "id": "leche-entera-pascual",
+      "name": "Leche entera Pascual",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 139,
+          "pack": 1000,
+          "label": "Leche entera Pascual 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73676"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 145,
+          "pack": 1000,
+          "label": "Leche Pascual 1l entera",
+          "url": "https://www.ahorramas.com/leche-pascual-1l-entera-69878.html"
+        }
+      ]
+    },
+    {
+      "id": "leche-desnatada-pascual",
+      "name": "Leche desnatada Pascual",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 129,
+          "pack": 1000,
+          "label": "Leche desnatada Pascual 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73678"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 135,
+          "pack": 1000,
+          "label": "Leche Pascual 1l desnatada",
+          "url": "https://www.ahorramas.com/leche-pascual-1l-desnatada-69879.html"
+        }
+      ]
+    },
+    {
+      "id": "leche-desnatada-calcio-pascual-movit",
+      "name": "Leche desnatada calcio Pascual Movit",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 159,
+          "pack": 1000,
+          "label": "Leche desnatada calcio Pascual Movit 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/104006"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 179,
+          "pack": 1000,
+          "label": "Leche Pascual calcio Movit 1l desnatada",
+          "url": "https://www.ahorramas.com/leche-pascual-calcio-movit-1l-desnatada-42941.html"
+        }
+      ]
+    },
+    {
+      "id": "leche-semidesnatada-calcio-pascual-movit",
+      "name": "Leche semidesnatada calcio Pascual Movit",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 159,
+          "pack": 1000,
+          "label": "Leche semidesnatada calcio Pascual Movit 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/112295"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 179,
+          "pack": 1000,
+          "label": "Leche Pascual calcio Movit 1l semidesnatada",
+          "url": "https://www.ahorramas.com/leche-pascual-calcio-movit-1l-semidesnatada-42939.html"
+        }
+      ]
+    },
+    {
+      "id": "bebida-de-almendras-alpro",
+      "name": "Bebida de almendras Alpro",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 219,
+          "pack": 1000,
+          "label": "Bebida de almendras Alpro 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/167442"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 219,
+          "pack": 1000,
+          "label": "Bebida de almendras Alpro 1l",
+          "url": "https://www.ahorramas.com/bebida-de-almendras-alpro-1l-52817.html"
+        }
+      ]
+    },
+    {
+      "id": "bebida-de-soja-ligera-alpro",
+      "name": "Bebida de soja Ligera Alpro",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 1000,
+          "label": "Bebida de soja Ligera Alpro 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/126349"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 179,
+          "pack": 1000,
+          "label": "Bebida de soja ligera Alpro 1l",
+          "url": "https://www.ahorramas.com/bebida-de-soja-ligera-alpro-1l-55871.html"
+        }
+      ]
+    },
+    {
+      "id": "mantequilla-ligera-sin-lactosa-asturiana",
+      "name": "Mantequilla ligera sin lactosa Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 425,
+          "pack": 250,
+          "label": "Mantequilla ligera sin lactosa Asturiana 250 g",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/216865"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 425,
+          "pack": 250,
+          "label": "Mantequilla ligera sin lactosa Asturiana 250g",
+          "url": "https://www.ahorramas.com/mantequilla-ligera-sin-lactosa-asturiana-250g-47174.html"
+        }
+      ]
+    },
+    {
+      "id": "nata-para-montar-asturiana",
+      "name": "Nata para montar Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 271,
+          "pack": 500,
+          "label": "Nata para montar Asturiana 500 ml",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/53765"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 285,
+          "pack": 500,
+          "label": "Nata para montar Asturiana 500ml",
+          "url": "https://www.ahorramas.com/nata-para-montar-asturiana-500ml-47175.html"
+        }
+      ]
+    },
+    {
+      "id": "pizza-prosciutto-dr-oetker-ristorante",
+      "name": "Pizza prosciutto Dr. Oetker Ristorante",
+      "category": "Refrigerados",
+      "size": 340,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 314,
+          "pack": 340,
+          "label": "Pizza prosciutto Dr. Oetker Ristorante 340 g",
+          "url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/183532"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 395,
+          "pack": 340,
+          "label": "Pizza Ristorante Dr Oetker 340g prosciutto",
+          "url": "https://www.ahorramas.com/pizza-ristorante-dr-oetker-340g-prosciutto-76572.html"
+        }
+      ]
+    },
+    {
+      "id": "arroz-redondo-sabroz-brillante",
+      "name": "Arroz redondo Sabroz Brillante",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 279,
+          "pack": 1000,
+          "label": "Arroz redondo Sabroz Brillante 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/142599"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 279,
+          "pack": 1000,
+          "label": "Arroz redondo Sabroz Brillante 1kg",
+          "url": "https://www.ahorramas.com/arroz-redondo-sabroz-brillante-1kg-19768.html"
+        }
+      ]
+    },
+    {
+      "id": "tagliatelle-nido-garofalo",
+      "name": "Tagliatelle nido Garofalo",
+      "category": "Despensa",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 500,
+          "label": "Tagliatelle nido Garofalo 500 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/188626"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 245,
+          "pack": 500,
+          "label": "Tagliatelle nido Garofalo 500g",
+          "url": "https://www.ahorramas.com/tagliatelle-nido-garofalo-500g-15960.html"
+        }
+      ]
+    },
+    {
+      "id": "sofrito-de-tomate-y-cebolla-gallina-blanca",
+      "name": "Sofrito de tomate y cebolla Gallina Blanca",
+      "category": "Despensa",
+      "size": 325,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 245,
+          "pack": 325,
+          "label": "Sofrito de tomate y cebolla Gallina Blanca 325 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/85943"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 225,
+          "pack": 325,
+          "label": "Sofrito con tomate y cebolla Gallina Blanca 325g",
+          "url": "https://www.ahorramas.com/sofrito-con-tomate-y-cebolla-gallina-blanca-325g-78741.html"
+        }
+      ]
+    },
+    {
+      "id": "cocido-madrileno-litoral",
+      "name": "Cocido madrileño Litoral",
+      "category": "Despensa",
+      "size": 425,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 345,
+          "pack": 425,
+          "label": "Cocido madrileño Litoral 425 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/35226"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 315,
+          "pack": 425,
+          "label": "Cocido Madrileño Litoral 425g",
+          "url": "https://www.ahorramas.com/cocido-madrileno-litoral-425g-480.html"
+        }
+      ]
+    },
+    {
+      "id": "aceite-de-girasol-koipe",
+      "name": "Aceite de girasol Koipe",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 285,
+          "pack": 1000,
+          "label": "Aceite de girasol Koipe 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/193"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 199,
+          "pack": 1000,
+          "label": "Aceite de girasol Koipe 1l",
+          "url": "https://www.ahorramas.com/aceite-de-girasol-koipe-1l-38478.html"
+        }
+      ]
+    },
+    {
+      "id": "ketchup-heinz",
+      "name": "Ketchup Heinz",
+      "category": "Despensa",
+      "size": 700,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 395,
+          "pack": 700,
+          "label": "Ketchup Heinz 700 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/277454"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 350,
+          "pack": 700,
+          "label": "Ketchup Heinz 700g",
+          "url": "https://www.ahorramas.com/ketchup-heinz-700g-19179.html"
+        }
+      ]
+    },
+    {
+      "id": "salsa-cheddar-bacon-orlando",
+      "name": "Salsa cheddar bacon Orlando",
+      "category": "Despensa",
+      "size": 245,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 230,
+          "pack": 245,
+          "label": "Salsa cheddar bacon Orlando 245 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/302722"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 199,
+          "pack": 245,
+          "label": "Salsa Orlando 245g cheddar bacon",
+          "url": "https://www.ahorramas.com/salsa-orlando-245g-cheddar-bacon-38217.html"
+        }
+      ]
+    },
+    {
+      "id": "salsa-chimichurri-salsas-asturianas",
+      "name": "Salsa chimichurri Salsas Asturianas",
+      "category": "Despensa",
+      "size": 295,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 293,
+          "pack": 295,
+          "label": "Salsa chimichurri Salsas Asturianas 295 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/188047"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 225,
+          "pack": 295,
+          "label": "Salsa Salsas Asturianas 295g chimichurri",
+          "url": "https://www.ahorramas.com/salsa-salsas-asturianas-295g-chimichurri-46943.html"
+        }
+      ]
+    },
+    {
+      "id": "salsa-barbacoa-hellmann-s",
+      "name": "Salsa barbacoa Hellmann's",
+      "category": "Despensa",
+      "size": 285,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 265,
+          "pack": 285,
+          "label": "Salsa barbacoa Hellmann's 285 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/188953"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 265,
+          "pack": 285,
+          "label": "Salsa barbacoa Hellmann's 285g",
+          "url": "https://www.ahorramas.com/salsa-barbacoa-hellmanns-285g-83380.html"
+        }
+      ]
+    },
+    {
+      "id": "escamas-de-sal-marina-maldon",
+      "name": "Escamas de sal marina Maldon",
+      "category": "Despensa",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 339,
+          "pack": 125,
+          "label": "Escamas de sal marina Maldon 125 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/169228"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 329,
+          "pack": 125,
+          "label": "Sal marina Maldon 125g en escamas",
+          "url": "https://www.ahorramas.com/sal-marina-maldon-125g-en-escamas-9597.html"
+        }
+      ]
+    },
+    {
+      "id": "navajuelas-del-pacifico-al-natural-orbe",
+      "name": "Navajuelas del Pacífico al natural Orbe",
+      "category": "Despensa",
+      "size": 63,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 239,
+          "pack": 63,
+          "label": "Navajuelas del Pacífico al natural Orbe 63 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/310535"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 200,
+          "pack": 63,
+          "label": "Navajuelas del Pacífico al natural Orbe 63g",
+          "url": "https://www.ahorramas.com/navajuelas-del-pacifico-al-natural-orbe-63g-77375.html"
+        }
+      ]
+    },
+    {
+      "id": "sopa-de-pollo-con-maravilla-gallina-blanca",
+      "name": "Sopa de pollo con maravilla Gallina Blanca",
+      "category": "Despensa",
+      "size": 85,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 89,
+          "pack": 85,
+          "label": "Sopa de pollo con maravilla Gallina Blanca 85 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/1767"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 85,
+          "pack": 85,
+          "label": "Sopa Gallina Blanca 85g pollo con maravilla",
+          "url": "https://www.ahorramas.com/sopa-gallina-blanca-85g-pollo-con-maravilla-233.html"
+        }
+      ]
+    },
+    {
+      "id": "sopa-de-ave-con-fideos-gallina-blanca",
+      "name": "Sopa de ave con fideos Gallina Blanca",
+      "category": "Despensa",
+      "size": 76,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 89,
+          "pack": 76,
+          "label": "Sopa de ave con fideos Gallina Blanca 76 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/525"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 85,
+          "pack": 76,
+          "label": "Sopa Gallina Blanca 76g ave con fideos",
+          "url": "https://www.ahorramas.com/sopa-gallina-blanca-76g-ave-con-fideos-227.html"
+        }
+      ]
+    },
+    {
+      "id": "sopa-de-verduras-gallina-blanca",
+      "name": "Sopa de verduras Gallina Blanca",
+      "category": "Despensa",
+      "size": 51,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 90,
+          "pack": 51,
+          "label": "Sopa de verduras Gallina Blanca 51 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/1459"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 85,
+          "pack": 51,
+          "label": "Sopa Gallina Blanca 51g verduras",
+          "url": "https://www.ahorramas.com/sopa-gallina-blanca-51g-verduras-232.html"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-saimaza",
+      "name": "Café molido mezcla Saimaza",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 419,
+          "pack": 250,
+          "label": "Café molido mezcla Saimaza 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/245"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 395,
+          "pack": 250,
+          "label": "Café molido Saimaza 250g mezcla",
+          "url": "https://www.ahorramas.com/cafe-molido-saimaza-250g-mezcla-54810.html"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-marcilla",
+      "name": "Café molido mezcla Marcilla",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 445,
+          "pack": 250,
+          "label": "Café molido mezcla Marcilla 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/161808"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 350,
+          "pack": 250,
+          "label": "Café molido Marcilla 250g mezcla",
+          "url": "https://www.ahorramas.com/cafe-molido-marcilla-250g-mezcla-74483.html"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-descafeinado-marcilla",
+      "name": "Café molido mezcla descafeinado Marcilla",
+      "category": "Desayuno",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 489,
+          "pack": 200,
+          "label": "Café molido mezcla descafeinado Marcilla 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/207234"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 350,
+          "pack": 200,
+          "label": "Café molido descafeinado Marcilla 200g mezcla",
+          "url": "https://www.ahorramas.com/cafe-molido-descafeinado-marcilla-200g-mezcla-3540.html"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-la-estrella",
+      "name": "Café molido mezcla La Estrella",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 389,
+          "pack": 250,
+          "label": "Café molido mezcla La Estrella 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/70573"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 350,
+          "pack": 250,
+          "label": "Café molido La Estrella mezcla 250g",
+          "url": "https://www.ahorramas.com/cafe-molido-la-estrella-mezcla-250g-1234.html"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-creme-express-marcilla",
+      "name": "Café molido mezcla créme express Marcilla",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 520,
+          "pack": 250,
+          "label": "Café molido mezcla créme express Marcilla 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/43193"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 495,
+          "pack": 250,
+          "label": "Café molido Marcilla 250g crème express mezcla",
+          "url": "https://www.ahorramas.com/cafe-molido-marcilla-250g-creme-express-mezcla-74249.html"
+        }
+      ]
+    },
+    {
+      "id": "cereales-solubles-eko",
+      "name": "Cereales solubles Eko",
+      "category": "Desayuno",
+      "size": 150,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 365,
+          "pack": 150,
+          "label": "Cereales solubles Eko 150 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/206"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 350,
+          "pack": 150,
+          "label": "Cereales solubles Eko 150g",
+          "url": "https://www.ahorramas.com/cereales-solubles-eko-150g-55430.html"
+        }
+      ]
+    },
+    {
+      "id": "manzanilla-hornimans",
+      "name": "Manzanilla Hornimans",
+      "category": "Desayuno",
+      "size": 25,
+      "unit": "ud",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 229,
+          "pack": 25,
+          "label": "Manzanilla Hornimans 25 unidades",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/154327"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 169,
+          "pack": 25,
+          "label": "Manzanilla Hornimans 25u",
+          "url": "https://www.ahorramas.com/manzanilla-hornimans-25u-44110.html"
+        }
+      ]
+    },
+    {
+      "id": "caramelo-liquido-royal",
+      "name": "Caramelo líquido Royal",
+      "category": "Desayuno",
+      "size": 400,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 305,
+          "pack": 400,
+          "label": "Caramelo líquido Royal 400 g",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/1169"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 300,
+          "pack": 400,
+          "label": "Caramelo líquido Royal 400g",
+          "url": "https://www.ahorramas.com/caramelo-liquido-royal-400g-29802.html"
+        }
+      ]
+    },
+    {
+      "id": "colorantes-alimentarios-dr-oetker",
+      "name": "Colorantes alimentarios Dr. Oetker",
+      "category": "Desayuno",
+      "size": 40,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 389,
+          "pack": 40,
+          "label": "Colorantes alimentarios Dr. Oetker 40 g",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/147899"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 319,
+          "pack": 40,
+          "label": "Colorantes alimentarios Dr Oetker 40g",
+          "url": "https://www.ahorramas.com/colorantes-alimentarios-dr-oetker-40g-31186.html"
+        }
+      ]
+    },
+    {
+      "id": "gelatina-de-fresa-royal",
+      "name": "Gelatina de fresa Royal",
+      "category": "Desayuno",
+      "size": 114,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 293,
+          "pack": 114,
+          "label": "Gelatina de fresa Royal 114 g",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/262260"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 290,
+          "pack": 114,
+          "label": "Gelatina de fresa Royal 114g",
+          "url": "https://www.ahorramas.com/gelatina-de-fresa-royal-114g-39799.html"
+        }
+      ]
+    },
+    {
+      "id": "tortitas-de-maiz-bicentury",
+      "name": "Tortitas de maíz Bicentury",
+      "category": "Desayuno",
+      "size": 130,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 185,
+          "pack": 130,
+          "label": "Tortitas de maíz Bicentury 130 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/84027"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 185,
+          "pack": 130,
+          "label": "Tortitas de maíz Bicentury 130g",
+          "url": "https://www.ahorramas.com/tortitas-de-maiz-bicentury-130g-74774.html"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-de-melocoton-diet-la-vieja-fabrica",
+      "name": "Mermelada de melocotón diet La Vieja Fábrica",
+      "category": "Desayuno",
+      "size": 280,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 280,
+          "label": "Mermelada de melocotón diet La Vieja Fábrica 280 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/232314"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 239,
+          "pack": 280,
+          "label": "Mermelada diet la vieja fabrica 280g melocoton",
+          "url": "https://www.ahorramas.com/mermelada-diet-la-vieja-fabrica-280g-melocoton-7537.html"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-de-naranja-amarga-diet-la-vieja-fabrica",
+      "name": "Mermelada de naranja amarga diet La Vieja Fábrica",
+      "category": "Desayuno",
+      "size": 290,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 290,
+          "label": "Mermelada de naranja amarga diet La Vieja Fábrica 290 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/181197"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 269,
+          "pack": 290,
+          "label": "Mermelada diet la vieja fabrica 290g naranja amarga",
+          "url": "https://www.ahorramas.com/mermelada-diet-la-vieja-fabrica-290g-naranja-amarga-7539.html"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-de-frambuesa-diet-la-vieja-fabrica",
+      "name": "Mermelada de frambuesa diet La Vieja Fábrica",
+      "category": "Desayuno",
+      "size": 280,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 325,
+          "pack": 280,
+          "label": "Mermelada de frambuesa diet La Vieja Fábrica 280 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/229936"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 269,
+          "pack": 280,
+          "label": "Mermelada diet la vieja fabrica 280g frambuesa",
+          "url": "https://www.ahorramas.com/mermelada-diet-la-vieja-fabrica-280g-frambuesa-80538.html"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-con-leche-milka",
+      "name": "Chocolate con leche Milka",
+      "category": "Desayuno",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 125,
+          "label": "Chocolate con leche Milka 125 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/66565"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 165,
+          "pack": 125,
+          "label": "Chocolate con leche Milka 125g",
+          "url": "https://www.ahorramas.com/chocolate-con-leche-milka-125g-75802.html"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-con-leche-bubbly-milka",
+      "name": "Chocolate con leche bubbly Milka",
+      "category": "Desayuno",
+      "size": 90,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 90,
+          "label": "Chocolate con leche bubbly Milka 90 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/55979"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 199,
+          "pack": 90,
+          "label": "Chocolate con leche Milka 90g bubbly",
+          "url": "https://www.ahorramas.com/chocolate-con-leche-milka-90g-bubbly-79390.html"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-negro-70-cacao-nestle",
+      "name": "Chocolate negro 70% cacao Nestlé",
+      "category": "Desayuno",
+      "size": 120,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 369,
+          "pack": 120,
+          "label": "Chocolate negro 70% cacao Nestlé 120 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/219060"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 325,
+          "pack": 120,
+          "label": "Chocolate negro 70% de cacao Nestlé 120g",
+          "url": "https://www.ahorramas.com/chocolate-negro-70-de-cacao-nestle-120g-36209.html"
+        }
+      ]
+    },
+    {
+      "id": "crema-de-cacao-con-avellanas-original-nocilla",
+      "name": "Crema de cacao con avellanas original Nocilla",
+      "category": "Desayuno",
+      "size": 360,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 399,
+          "pack": 360,
+          "label": "Crema de cacao con avellanas original Nocilla 360 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/101751"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 399,
+          "pack": 360,
+          "label": "Crema de cacao y avellanas Nocilla 360g original",
+          "url": "https://www.ahorramas.com/crema-de-cacao-y-avellanas-nocilla-360g-original-45140.html"
+        }
+      ]
+    },
+    {
+      "id": "caramelos-de-eucalipto-pictolin",
+      "name": "Caramelos de eucalipto Pictolin",
+      "category": "Desayuno",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 259,
+          "pack": 300,
+          "label": "Caramelos de eucalipto Pictolin 300 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/149699"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 259,
+          "pack": 300,
+          "label": "Caramelos Pictolín 300g eucalipto",
+          "url": "https://www.ahorramas.com/caramelos-pictolin-300g-eucalipto-36824.html"
+        }
+      ]
+    },
+    {
+      "id": "ensaladilla-de-cangrejo-ensalandia",
+      "name": "Ensaladilla de cangrejo Ensalandia",
+      "category": "Refrigerados",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 250,
+          "label": "Ensaladilla de cangrejo Ensalandia 250 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/189920"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 160,
+          "pack": 250,
+          "label": "Ensaladilla ensalandia 250g cangrejo",
+          "url": "https://www.ahorramas.com/ensaladilla-ensalandia-250g-cangrejo-15528.html"
+        }
+      ]
+    },
+    {
+      "id": "callos-a-la-madrilena-litoral",
+      "name": "Callos a la madrileña Litoral",
+      "category": "Despensa",
+      "size": 370,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 519,
+          "pack": 370,
+          "label": "Callos a la madrileña Litoral 370 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/46587"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 399,
+          "pack": 370,
+          "label": "Callos a la madrileña Litoral 370g",
+          "url": "https://www.ahorramas.com/callos-a-la-madrilena-litoral-370g-74902.html"
+        }
+      ]
+    },
+    {
+      "id": "pipas-tostadas-con-lena-manzanares",
+      "name": "Pipas tostadas con leña Manzanares",
+      "category": "Despensa",
+      "size": 360,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 360,
+          "label": "Pipas tostadas con leña Manzanares 360 g",
+          "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/297836"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 275,
+          "pack": 360,
+          "label": "Pipas tostadas con leña Manzanares 360g",
+          "url": "https://www.ahorramas.com/pipas-tostadas-con-lena-manzanares-360g-16744.html"
+        }
+      ]
+    },
+    {
+      "id": "kombucha-con-jengibre-y-limon-komvida",
+      "name": "Kombucha con jengibre y limón Komvida",
+      "category": "Bebidas",
+      "size": 250,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 278,
+          "pack": 250,
+          "label": "Kombucha con jengibre y limón Komvida 250 ml",
+          "url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/277589"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 265,
+          "pack": 250,
+          "label": "Kombucha Komvida 250ml jengibre y limón",
+          "url": "https://www.ahorramas.com/kombucha-komvida-250ml-jengibre-y-limon-62716.html"
+        }
+      ]
+    },
+    {
+      "id": "kombucha-con-frutos-rojos-komvida",
+      "name": "Kombucha con frutos rojos Komvida",
+      "category": "Bebidas",
+      "size": 250,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 265,
+          "pack": 250,
+          "label": "Kombucha con frutos rojos Komvida 250 ml",
+          "url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/277590"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 265,
+          "pack": 250,
+          "label": "Kombucha Komvida 250ml frutos rojos",
+          "url": "https://www.ahorramas.com/kombucha-komvida-250ml-frutos-rojos-62719.html"
+        }
+      ]
+    },
+    {
+      "id": "nectar-de-naranja-granini",
+      "name": "Néctar de naranja Granini",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 325,
+          "pack": 1000,
+          "label": "Néctar de naranja Granini 1 L",
+          "url": "https://www.dia.es/zumos/naranja/p/48631"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 299,
+          "pack": 1000,
+          "label": "Néctar de naranja Granini 1l",
+          "url": "https://www.ahorramas.com/nectar-de-naranja-granini-1l-38511.html"
+        }
+      ]
+    },
+    {
+      "id": "bebida-de-zumo-de-melocoton-granini",
+      "name": "Bebida de zumo de melocotón Granini",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 309,
+          "pack": 1000,
+          "label": "Bebida de zumo de melocotón Granini 1 L",
+          "url": "https://www.dia.es/zumos/melocoton-y-pina/p/50613"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 299,
+          "pack": 1000,
+          "label": "Bebida con zumo de melocotón Granini 1l",
+          "url": "https://www.ahorramas.com/bebida-con-zumo-de-melocoton-granini-1l-38512.html"
+        }
+      ]
+    },
+    {
+      "id": "nectar-pina-granini",
+      "name": "Néctar piña Granini",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 314,
+          "pack": 1000,
+          "label": "Néctar piña Granini 1 L",
+          "url": "https://www.dia.es/zumos/melocoton-y-pina/p/50614"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 299,
+          "pack": 1000,
+          "label": "Néctar de piña Granini 1l",
+          "url": "https://www.ahorramas.com/nectar-de-pina-granini-1l-38510.html"
+        }
+      ]
+    },
+    {
+      "id": "nectar-de-maracuya-don-simon",
+      "name": "Néctar de maracuyá Don Simón",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 245,
+          "pack": 1500,
+          "label": "Néctar de maracuyá Don Simón 1,5 L",
+          "url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/188533"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 195,
+          "pack": 1500,
+          "label": "Néctar de maracuyá Don Simón 1,5l",
+          "url": "https://www.ahorramas.com/nectar-de-maracuya-don-simon-15l-32472.html"
+        }
+      ]
+    },
+    {
+      "id": "limpiador-en-crema-cif",
+      "name": "Limpiador en crema Cif",
+      "category": "Limpieza y hogar",
+      "size": 750,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 314,
+          "pack": 750,
+          "label": "Limpiador en crema Cif 750 ml",
+          "url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/48317"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 199,
+          "pack": 750,
+          "label": "Limpiador crema Cif 750ml",
+          "url": "https://www.ahorramas.com/limpiador-crema-cif-750ml-60288.html"
+        }
+      ]
+    },
+    {
+      "id": "champu-clasico-h-s",
+      "name": "Champú clásico H&S",
+      "category": "Higiene",
+      "size": 800,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 899,
+          "pack": 800,
+          "label": "Champú clásico H&S 800 ml",
+          "url": "https://www.dia.es/cabello-y-belleza/champu/p/301747"
+        },
+        {
+          "storeId": "ahorramas",
+          "price": 799,
+          "pack": 800,
+          "label": "Champú H&S 800 ml Clásico",
+          "url": "https://www.ahorramas.com/champu-hs-800-ml-clasico-75416.html"
         }
       ]
     }

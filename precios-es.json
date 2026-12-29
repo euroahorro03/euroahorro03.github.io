@@ -1,0 +1,3015 @@
+{
+  "updated": "2026-12-29T13:42:17+00:00",
+  "zone": "Referencia general (es) · Dia España",
+  "sources": [
+    {
+      "storeId": "dia",
+      "name": "Dia",
+      "url": "https://github.com/ruvelro/opencesta/releases/tag/prices-2026-12-29"
+    }
+  ],
+  "items": [
+    {
+      "id": "leche-entera",
+      "name": "Leche entera Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 129,
+          "pack": 1000,
+          "label": "Leche entera Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/16065"
+        },
+        {
+          "storeId": "dia",
+          "price": 96,
+          "pack": 1000,
+          "label": "Leche entera Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/608",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "arroz-redondo",
+      "name": "Arroz redondo SOS",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 188,
+          "pack": 1000,
+          "label": "Arroz redondo SOS 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/21415"
+        },
+        {
+          "storeId": "dia",
+          "price": 115,
+          "pack": 1000,
+          "label": "Arroz extra Dia Arrozona 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/151",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "cafe-nescafe",
+      "name": "Café soluble natural Nescafé",
+      "category": "Desayuno",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 809,
+          "pack": 200,
+          "label": "Café soluble natural Nescafé 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/234"
+        },
+        {
+          "storeId": "dia",
+          "price": 390,
+          "pack": 200,
+          "label": "Café soluble clásico Dia Cafetería 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/34615",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "caldo-pollo",
+      "name": "Caldo de pollo Gallina Blanca",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 230,
+          "pack": 1000,
+          "label": "Caldo de pollo Gallina Blanca 1 L",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/150913"
+        },
+        {
+          "storeId": "dia",
+          "price": 75,
+          "pack": 1000,
+          "label": "Caldo de pollo Dia Al Punto 1 L",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/314927",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "fabada-litoral",
+      "name": "Fabada asturiana Litoral",
+      "category": "Despensa",
+      "size": 420,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 265,
+          "pack": 420,
+          "label": "Fabada asturiana Litoral 420 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/603"
+        },
+        {
+          "storeId": "dia",
+          "price": 145,
+          "pack": 435,
+          "label": "Fabada asturiana Dia Al Punto 435 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/47840",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "oreo-mini",
+      "name": "Galletas Mini Oreo",
+      "category": "Desayuno",
+      "size": 160,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 160,
+          "label": "Oreo mini 160 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/36798"
+        }
+      ]
+    },
+    {
+      "id": "nutella",
+      "name": "Crema de cacao y avellanas Nutella",
+      "category": "Desayuno",
+      "size": 350,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 399,
+          "pack": 350,
+          "label": "Nutella 350 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/49869"
+        },
+        {
+          "storeId": "dia",
+          "price": 223,
+          "pack": 380,
+          "label": "Crema de avellanas y cacao Dia Temptation 380 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/301463",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "zanahorias",
+      "name": "Zanahorias",
+      "category": "Fruta y verdura",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 119,
+          "pack": 1000,
+          "label": "Zanahoria 1 Kg",
+          "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/11421"
+        }
+      ]
+    },
+    {
+      "id": "huevos-camperos",
+      "name": "Huevos camperos Pazo de Vilane",
+      "category": "Lácteos y huevos",
+      "size": 12,
+      "unit": "ud",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 469,
+          "pack": 12,
+          "label": "Huevos camperos Pazo de Vilane 12 unidades",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/241893"
+        }
+      ]
+    },
+    {
+      "id": "leche-semi",
+      "name": "Leche semidesnatada Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 117,
+          "pack": 1000,
+          "label": "Leche semidesnatada Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/17548"
+        },
+        {
+          "storeId": "dia",
+          "price": 83,
+          "pack": 1000,
+          "label": "Leche semidesnatada Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/504",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "leche-desnatada",
+      "name": "Leche desnatada Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 113,
+          "pack": 1000,
+          "label": "Leche desnatada Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/16066"
+        },
+        {
+          "storeId": "dia",
+          "price": 81,
+          "pack": 1000,
+          "label": "Leche desnatada Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/607",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "puleva-omega",
+      "name": "Bebida láctea Puleva Omega 3",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 1000,
+          "label": "Leche desnatada omega 3 Puleva 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/30052"
+        }
+      ]
+    },
+    {
+      "id": "puleva-nueces",
+      "name": "Bebida láctea Puleva Omega 3 con nueces",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 195,
+          "pack": 1000,
+          "label": "Bebida láctea omega 3 con nueces Puleva 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/121677"
+        }
+      ]
+    },
+    {
+      "id": "mantequilla",
+      "name": "Mantequilla Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 373,
+          "pack": 250,
+          "label": "Mantequilla Asturiana 250 g",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/53766"
+        },
+        {
+          "storeId": "dia",
+          "price": 205,
+          "pack": 250,
+          "label": "Mantequilla sin sal Dia Láctea 250 g",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/268201",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "queso-untar",
+      "name": "Queso de untar Philadelphia Original",
+      "category": "Lácteos y huevos",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 289,
+          "pack": 250,
+          "label": "Philadelphia original 250 g",
+          "url": "https://www.dia.es/quesos/untable-y-en-porciones/p/45247"
+        },
+        {
+          "storeId": "dia",
+          "price": 379,
+          "pack": 350,
+          "label": "Philadelphia original 350 g",
+          "url": "https://www.dia.es/quesos/untable-y-en-porciones/p/189086"
+        }
+      ]
+    },
+    {
+      "id": "queso-untar-light",
+      "name": "Queso de untar Philadelphia Light",
+      "category": "Lácteos y huevos",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 290,
+          "pack": 250,
+          "label": "Philadelphia light 250 g",
+          "url": "https://www.dia.es/quesos/untable-y-en-porciones/p/46047"
+        }
+      ]
+    },
+    {
+      "id": "caldo-verduras",
+      "name": "Caldo de verduras Gallina Blanca",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 180,
+          "pack": 1000,
+          "label": "Caldo de verduras Gallina Blanca 1 L",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/189160"
+        },
+        {
+          "storeId": "dia",
+          "price": 95,
+          "pack": 1000,
+          "label": "Caldo de verduras Dia Al Punto 1 L",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/314924",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "sopa-pollo",
+      "name": "Sopa de pollo con fideos Gallina Blanca",
+      "category": "Despensa",
+      "size": 71,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 85,
+          "pack": 71,
+          "label": "Sopa de pollo con fideos Gallina Blanca 71 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/530"
+        },
+        {
+          "storeId": "dia",
+          "price": 55,
+          "pack": 71,
+          "label": "Sopa de pollo con fideos Dia Al Punto 71 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/295312",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "tomate-hida",
+      "name": "Tomate frito casero Hida",
+      "category": "Despensa",
+      "size": 340,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 157,
+          "pack": 340,
+          "label": "Tomate frito estilo casero Hida 340 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/101722"
+        },
+        {
+          "storeId": "dia",
+          "price": 120,
+          "pack": 350,
+          "label": "Tomate frito casero Dia Vegecampo 350 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/45500",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "concentrado-hida",
+      "name": "Tomate doble concentrado Hida",
+      "category": "Despensa",
+      "size": 170,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 149,
+          "pack": 170,
+          "label": "Tomate doble concentrado Hida 170 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/241206"
+        }
+      ]
+    },
+    {
+      "id": "azucar",
+      "name": "Azúcar blanco Azucarera",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 102,
+          "pack": 1000,
+          "label": "Azúcar blanco Azucarera 1 Kg",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/178"
+        },
+        {
+          "storeId": "dia",
+          "price": 90,
+          "pack": 1000,
+          "label": "Azúcar blanco Dia 1 Kg",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/81798",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "cafe-descafeinado",
+      "name": "Café soluble descafeinado Nescafé",
+      "category": "Desayuno",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 809,
+          "pack": 200,
+          "label": "Café soluble descafeinado Nescafé 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/233"
+        },
+        {
+          "storeId": "dia",
+          "price": 440,
+          "pack": 200,
+          "label": "Café soluble descafeinado Dia Cafetería 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/230",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "colacao",
+      "name": "Cacao soluble ColaCao Original",
+      "category": "Desayuno",
+      "size": 383,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 500,
+          "pack": 383,
+          "label": "ColaCao 383 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/64150"
+        },
+        {
+          "storeId": "dia",
+          "price": 279,
+          "pack": 500,
+          "label": "Cacao soluble Dia Temptation 500 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/237",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "colacao-familiar",
+      "name": "Cacao soluble ColaCao Original familiar",
+      "category": "Desayuno",
+      "size": 760,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 700,
+          "pack": 760,
+          "label": "ColaCao 760 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/161437"
+        },
+        {
+          "storeId": "dia",
+          "price": 441,
+          "pack": 900,
+          "label": "Cacao soluble Dia Temptation 900 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/238",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "nesquik",
+      "name": "Cacao instantáneo Nesquik",
+      "category": "Desayuno",
+      "size": 390,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 405,
+          "pack": 390,
+          "label": "Nesquik 390 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/204"
+        }
+      ]
+    },
+    {
+      "id": "corn-flakes",
+      "name": "Cereales Corn Flakes Kellogg's",
+      "category": "Desayuno",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 300,
+          "pack": 500,
+          "label": "Cereales corn flakes Kellogg's 500 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/19372"
+        },
+        {
+          "storeId": "dia",
+          "price": 149,
+          "pack": 500,
+          "label": "Cereales corn flakes Gran Dia 500 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/66956",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "choco-krispies",
+      "name": "Cereales Choco Krispies Kellogg's",
+      "category": "Desayuno",
+      "size": 420,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 365,
+          "pack": 420,
+          "label": "Cereales Choco Krispies Kellogg's 420 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/130840"
+        }
+      ]
+    },
+    {
+      "id": "pan-bimbo",
+      "name": "Pan de molde blanco Bimbo",
+      "category": "Panadería",
+      "size": 700,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 259,
+          "pack": 700,
+          "label": "Pan de molde blanco Bimbo 700 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/29778"
+        },
+        {
+          "storeId": "dia",
+          "price": 115,
+          "pack": 820,
+          "label": "Pan de molde blanco El Molino de Dia 820 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/77955",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "patatas",
+      "name": "Patatas",
+      "category": "Fruta y verdura",
+      "size": 3000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 449,
+          "pack": 4000,
+          "label": "Patatas 4 Kg",
+          "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/296356"
+        }
+      ]
+    },
+    {
+      "id": "cebollas",
+      "name": "Cebollas",
+      "category": "Fruta y verdura",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 69,
+          "pack": 1000,
+          "label": "Cebolla malla 1 kg",
+          "url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/11459"
+        },
+        {
+          "storeId": "dia",
+          "price": 229,
+          "pack": 1500,
+          "label": "Cebolla malla 1.5 Kg",
+          "url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/193474"
+        }
+      ]
+    },
+    {
+      "id": "naranjas",
+      "name": "Naranjas de mesa",
+      "category": "Fruta y verdura",
+      "size": 2000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 2000,
+          "label": "Naranja de mesa malla 2 Kg",
+          "url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/11467"
+        }
+      ]
+    },
+    {
+      "id": "limones",
+      "name": "Limones",
+      "category": "Fruta y verdura",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 125,
+          "pack": 750,
+          "label": "Limones malla 750 g",
+          "url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/11463"
+        }
+      ]
+    },
+    {
+      "id": "agua-bezoya",
+      "name": "Agua mineral Bezoya",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 77,
+          "pack": 1500,
+          "label": "Agua mineral Bezoya 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/44302"
+        },
+        {
+          "storeId": "dia",
+          "price": 27,
+          "pack": 1500,
+          "label": "Agua mineral Dia 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/26995",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "agua-aquarel",
+      "name": "Agua mineral Nestlé Aquarel",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 64,
+          "pack": 1500,
+          "label": "Agua mineral Aquarel 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/38301"
+        }
+      ]
+    },
+    {
+      "id": "agua-solan",
+      "name": "Agua mineral Solán de Cabras",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 85,
+          "pack": 1500,
+          "label": "Agua mineral Solán de Cabras 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/56684"
+        }
+      ]
+    },
+    {
+      "id": "agua-vichy",
+      "name": "Agua con gas Vichy Catalán",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 165,
+          "pack": 1000,
+          "label": "Agua mineral con gas Vichy Catalán 1 L",
+          "url": "https://www.dia.es/agua-y-refrescos/agua/p/683"
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola Original",
+      "category": "Bebidas",
+      "size": 2000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 227,
+          "pack": 2000,
+          "label": "Coca-Cola 2 L",
+          "url": "https://www.dia.es/agua-y-refrescos/cola/p/659"
+        }
+      ]
+    },
+    {
+      "id": "coca-cola-zero",
+      "name": "Coca-Cola Zero Azúcar",
+      "category": "Bebidas",
+      "size": 2000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 227,
+          "pack": 2000,
+          "label": "Coca-Cola zero azúcar 2 L",
+          "url": "https://www.dia.es/agua-y-refrescos/cola/p/28236"
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite lima limón",
+      "category": "Bebidas",
+      "size": 2000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 169,
+          "pack": 2000,
+          "label": "Sprite 2 L",
+          "url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/112325"
+        }
+      ]
+    },
+    {
+      "id": "fanta-naranja",
+      "name": "Fanta naranja",
+      "category": "Bebidas",
+      "size": 2000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 2000,
+          "label": "Fanta de naranja 2 L",
+          "url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/685"
+        }
+      ]
+    },
+    {
+      "id": "aquarius-naranja",
+      "name": "Aquarius naranja",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 220,
+          "pack": 1500,
+          "label": "Aquarius de naranja 1,5 L",
+          "url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/117445"
+        }
+      ]
+    },
+    {
+      "id": "tonica",
+      "name": "Tónica Schweppes Original",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 1000,
+          "label": "Tónica Schweppes 1 L",
+          "url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/72661"
+        }
+      ]
+    },
+    {
+      "id": "uvas-blancas",
+      "name": "Uvas blancas sin semillas",
+      "category": "Fruta y verdura",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 250,
+          "pack": 500,
+          "label": "Uva blanca sin semilla bandeja 500 g",
+          "url": "https://www.dia.es/frutas/platanos-y-uvas/p/2672"
+        }
+      ]
+    },
+    {
+      "id": "uvas-rojas",
+      "name": "Uvas rojas sin semillas",
+      "category": "Fruta y verdura",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 500,
+          "label": "Uva roja sin semilla bandeja 500 g",
+          "url": "https://www.dia.es/frutas/platanos-y-uvas/p/265910"
+        }
+      ]
+    },
+    {
+      "id": "frambuesas",
+      "name": "Frambuesas",
+      "category": "Fruta y verdura",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 289,
+          "pack": 170,
+          "label": "Frambuesa 170 g",
+          "url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/312715"
+        }
+      ]
+    },
+    {
+      "id": "arandanos",
+      "name": "Arándanos",
+      "category": "Fruta y verdura",
+      "size": 225,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 399,
+          "pack": 225,
+          "label": "Arándanos 225 g",
+          "url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/197478"
+        },
+        {
+          "storeId": "dia",
+          "price": 679,
+          "pack": 450,
+          "label": "Arándanos 450 g",
+          "url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/312711"
+        }
+      ]
+    },
+    {
+      "id": "pimiento-tricolor",
+      "name": "Pimientos tricolor",
+      "category": "Fruta y verdura",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 500,
+          "label": "Pimientos tricolor 500 g",
+          "url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/102283"
+        }
+      ]
+    },
+    {
+      "id": "salmon-dados",
+      "name": "Dados de salmón ahumado Skandia",
+      "category": "Pescado",
+      "size": 100,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 399,
+          "pack": 100,
+          "label": "Salmón ahumado en dados Skandia 100 g",
+          "url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308085"
+        }
+      ]
+    },
+    {
+      "id": "sardinas-albo",
+      "name": "Sardinas en aceite de oliva Albo",
+      "category": "Pescado",
+      "size": 85,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 289,
+          "pack": 85,
+          "label": "Sardinas en aceite de oliva Albo 85 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/137118"
+        }
+      ]
+    },
+    {
+      "id": "merluza-corazones",
+      "name": "Corazones de merluza Pescanova",
+      "category": "Congelados",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 786,
+          "pack": 500,
+          "label": "Corazones de merluza Pescanova 500 g",
+          "url": "https://www.dia.es/pescados-y-mariscos/congelado/p/69088"
+        }
+      ]
+    },
+    {
+      "id": "empanadillas",
+      "name": "Empanadillas de atún La Cocinera",
+      "category": "Congelados",
+      "size": 312,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 524,
+          "pack": 312,
+          "label": "Empanadillas de atún MSC La Cocinera 312 g",
+          "url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/912"
+        }
+      ]
+    },
+    {
+      "id": "patatas-gajo",
+      "name": "Patatas gajo rústicas McCain",
+      "category": "Congelados",
+      "size": 750,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 375,
+          "pack": 750,
+          "label": "Patatas gajo rústicas McCain 750 g",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/250786"
+        },
+        {
+          "storeId": "dia",
+          "price": 165,
+          "pack": 750,
+          "label": "Patatas gajo Dia Patatas Unidas 750 g",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/262685",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "patatas-tradicion",
+      "name": "Patatas fritas Tradition McCain",
+      "category": "Congelados",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 379,
+          "pack": 1000,
+          "label": "Patatas fritas tradicionales McCain 1 Kg",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/194709"
+        },
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 1000,
+          "label": "Patatas corte clásico Dia Patatas Unidas 1 Kg",
+          "url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/262861",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "pollo-asado",
+      "name": "Tiras de pechuga de pollo asado La Pila",
+      "category": "Charcutería",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 125,
+          "label": "Tiras de pechuga de pollo asado La pila 125 g",
+          "url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/105462"
+        }
+      ]
+    },
+    {
+      "id": "margarina",
+      "name": "Margarina Tulipán Original",
+      "category": "Lácteos y huevos",
+      "size": 400,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 289,
+          "pack": 400,
+          "label": "Margarina Tulipán 400 g",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/275561"
+        }
+      ]
+    },
+    {
+      "id": "semi-sin-lactosa",
+      "name": "Leche semidesnatada sin lactosa Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 134,
+          "pack": 1000,
+          "label": "Leche semidesnatada sin lactosa Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/148777"
+        },
+        {
+          "storeId": "dia",
+          "price": 94,
+          "pack": 1000,
+          "label": "Leche semidesnatada sin lactosa Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/130063",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "desnatada-sin-lactosa",
+      "name": "Leche desnatada sin lactosa Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 128,
+          "pack": 1000,
+          "label": "Leche desnatada sin lactosa Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/169355"
+        },
+        {
+          "storeId": "dia",
+          "price": 91,
+          "pack": 1000,
+          "label": "Leche desnatada sin lactosa Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/185450",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "entera-sin-lactosa",
+      "name": "Leche entera sin lactosa Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 138,
+          "pack": 1000,
+          "label": "Leche entera sin lactosa Asturiana 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/240523"
+        },
+        {
+          "storeId": "dia",
+          "price": 103,
+          "pack": 1000,
+          "label": "Leche entera sin lactosa Dia Láctea 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/225278",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "bebida-avena",
+      "name": "Bebida de avena Yosoy",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 171,
+          "pack": 1000,
+          "label": "Bebida de avena Yosoy 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/270828"
+        },
+        {
+          "storeId": "dia",
+          "price": 95,
+          "pack": 1000,
+          "label": "Bebida de avena Dia Vegedia 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267682",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "bebida-almendra",
+      "name": "Bebida de almendras sin azúcar Alpro",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 219,
+          "pack": 1000,
+          "label": "Bebida de almendras sin azúcar Alpro 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/285658"
+        },
+        {
+          "storeId": "dia",
+          "price": 149,
+          "pack": 1000,
+          "label": "Bebida de almendras 0% azúcares Dia Vegedia 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267684",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "zumo-tomate",
+      "name": "Zumo de tomate Granini",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 319,
+          "pack": 1000,
+          "label": "Zumo de tomate Granini 1 L",
+          "url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/125714"
+        }
+      ]
+    },
+    {
+      "id": "pizza-quesos",
+      "name": "Pizza cuatro quesos Casa Tarradellas",
+      "category": "Refrigerados",
+      "size": 390,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 325,
+          "pack": 390,
+          "label": "Pizza 4 quesos Casa Tarradellas 390 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/39962"
+        }
+      ]
+    },
+    {
+      "id": "pizza-jamon",
+      "name": "Pizza jamón y queso Casa Tarradellas",
+      "category": "Refrigerados",
+      "size": 405,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 325,
+          "pack": 405,
+          "label": "Pizza jamón y queso Casa Tarradellas 405 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/24712"
+        }
+      ]
+    },
+    {
+      "id": "pizza-espinacas",
+      "name": "Pizza Spinaci Ristorante Dr. Oetker",
+      "category": "Congelados",
+      "size": 390,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 390,
+          "label": "Pizza spinaci Dr. Oetker Ristorante 390 g",
+          "url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/215666"
+        }
+      ]
+    },
+    {
+      "id": "garbanzos-espinacas",
+      "name": "Garbanzos con espinacas Litoral",
+      "category": "Despensa",
+      "size": 425,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 236,
+          "pack": 425,
+          "label": "Garbanzos con espinacas Litoral 425 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/189861"
+        }
+      ]
+    },
+    {
+      "id": "guisantes-bonduelle",
+      "name": "Guisantes extrafinos Bonduelle en tarro",
+      "category": "Despensa",
+      "size": 465,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 436,
+          "pack": 465,
+          "label": "Guisantes extra finos Bonduelle 465 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/172849"
+        }
+      ]
+    },
+    {
+      "id": "frijoles",
+      "name": "Frijoles negros enteros La Costeña",
+      "category": "Despensa",
+      "size": 560,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 387,
+          "pack": 560,
+          "label": "Frijoles negros enteros La Costeña 560 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/188235"
+        }
+      ]
+    },
+    {
+      "id": "aceitunas",
+      "name": "Aceitunas rellenas de anchoa Serpis",
+      "category": "Despensa",
+      "size": 130,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 210,
+          "pack": 130,
+          "label": "Aceitunas rellenas de anchoa Serpis 130 g",
+          "url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/125055"
+        }
+      ]
+    },
+    {
+      "id": "crema-knorr",
+      "name": "Crema de zanahoria, calabaza y guisantes Knorr",
+      "category": "Despensa",
+      "size": 500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 272,
+          "pack": 500,
+          "label": "Crema de zanahoria, calabaza y guisantes Knorr 500 ml",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/261928"
+        }
+      ]
+    },
+    {
+      "id": "arroz-vaporizado",
+      "name": "Arroz vaporizado Brillante",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 1000,
+          "label": "Arroz vaporizado Brillante 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/28055"
+        },
+        {
+          "storeId": "dia",
+          "price": 155,
+          "pack": 1000,
+          "label": "Arroz vaporizado Dia Arrozona 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/28809",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "pasta-margaritas",
+      "name": "Margaritas con tomate y espinacas Gallo",
+      "category": "Despensa",
+      "size": 450,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 160,
+          "pack": 450,
+          "label": "Margaritas con tomate y espinacas Gallo 450 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/162393"
+        }
+      ]
+    },
+    {
+      "id": "fideo-gallo",
+      "name": "Fideos n.º 4 Gallo",
+      "category": "Despensa",
+      "size": 450,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 125,
+          "pack": 450,
+          "label": "Fideo N.º 4 Gallo 450 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/139628"
+        }
+      ]
+    },
+    {
+      "id": "aove-carbonell",
+      "name": "Aceite de oliva virgen extra Carbonell",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 725,
+          "pack": 1000,
+          "label": "Aceite de oliva virgen extra Carbonell 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/70791"
+        }
+      ]
+    },
+    {
+      "id": "aceite-suave",
+      "name": "Aceite de oliva suave Carbonell",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 575,
+          "pack": 1000,
+          "label": "Aceite de oliva suave Carbonell 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/100"
+        },
+        {
+          "storeId": "dia",
+          "price": 350,
+          "pack": 1000,
+          "label": "Aceite de oliva suave Dia La Almazara del Olivar 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/104",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "aceite-intenso",
+      "name": "Aceite de oliva intenso La Masía",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 449,
+          "pack": 1000,
+          "label": "Aceite de oliva intenso La masía 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/16144"
+        },
+        {
+          "storeId": "dia",
+          "price": 350,
+          "pack": 1000,
+          "label": "Aceite de oliva intenso Dia La Almazara del Olivar 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/105",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "mayonesa",
+      "name": "Mayonesa Hellmann's",
+      "category": "Despensa",
+      "size": 450,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 295,
+          "pack": 450,
+          "label": "Mayonesa Hellmann's 450 ml",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/101007"
+        },
+        {
+          "storeId": "dia",
+          "price": 139,
+          "pack": 450,
+          "label": "Mayonesa Dia Salseo 450 ml",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/53720",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "salsa-soja",
+      "name": "Salsa de soja Heinz",
+      "category": "Despensa",
+      "size": 150,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 318,
+          "pack": 150,
+          "label": "Salsa de soja Heinz 150 ml",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/81337"
+        }
+      ]
+    },
+    {
+      "id": "salsa-brava",
+      "name": "Salsa brava Orlando",
+      "category": "Despensa",
+      "size": 290,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 156,
+          "pack": 290,
+          "label": "Salsa brava Orlando 290 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/247528"
+        }
+      ]
+    },
+    {
+      "id": "pan-sin-gluten",
+      "name": "Pan de molde clásico sin gluten Schär",
+      "category": "Panadería",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 251,
+          "pack": 300,
+          "label": "Pan de molde sin gluten Schär 300 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/178617"
+        }
+      ]
+    },
+    {
+      "id": "pan-cereales-sin-gluten",
+      "name": "Pan de molde con cereales sin gluten Schär",
+      "category": "Panadería",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 300,
+          "label": "Pan de molde con cereales sin gluten Schär 300 g",
+          "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/216297"
+        }
+      ]
+    },
+    {
+      "id": "tortas-aceite",
+      "name": "Tortas de aceite Inés Rosales",
+      "category": "Panadería",
+      "size": 180,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 180,
+          "label": "Tortas de aceite de oliva Inés Rosales 180 g",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/136186"
+        }
+      ]
+    },
+    {
+      "id": "galletas-principe",
+      "name": "Galletas Príncipe LU",
+      "category": "Desayuno",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 219,
+          "pack": 300,
+          "label": "Galletas Príncipe LU 300 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/18992"
+        }
+      ]
+    },
+    {
+      "id": "campurrianas",
+      "name": "Galletas Campurrianas Cuétara",
+      "category": "Desayuno",
+      "size": 755,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 419,
+          "pack": 755,
+          "label": "Galletas campurrianas Cuétara 755 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/458"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-fresa",
+      "name": "Mermelada de fresas de temporada Hero",
+      "category": "Desayuno",
+      "size": 350,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 282,
+          "pack": 350,
+          "label": "Mermelada de fresas de temporada Hero 350 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/161423"
+        },
+        {
+          "storeId": "dia",
+          "price": 142,
+          "pack": 390,
+          "label": "Mermelada de fresa extra Dia Fruticampo 390 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/135272",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "mermelada-melocoton",
+      "name": "Mermelada de melocotón de temporada Hero",
+      "category": "Desayuno",
+      "size": 350,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 282,
+          "pack": 350,
+          "label": "Mermelada de melocotón de temporada Hero 350 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/161432"
+        },
+        {
+          "storeId": "dia",
+          "price": 150,
+          "pack": 390,
+          "label": "Mermelada de melocotón extra Dia Fruticampo 390 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/135271",
+          "alternative": true
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido",
+      "name": "Café molido natural Marcilla",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 445,
+          "pack": 250,
+          "label": "Café molido natural Marcilla 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/151636"
+        },
+        {
+          "storeId": "dia",
+          "price": 849,
+          "pack": 500,
+          "label": "Café molido natural Marcilla 500 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/253585"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-leche",
+      "name": "Chocolate con leche Nestlé Extrafino",
+      "category": "Desayuno",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 150,
+          "pack": 125,
+          "label": "Chocolate con leche Nestlé Extrafino 125 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/216"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-negro",
+      "name": "Chocolate negro 85 % Nestlé",
+      "category": "Desayuno",
+      "size": 120,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 419,
+          "pack": 120,
+          "label": "Chocolate negro 85% cacao Nestlé Dark 120 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/267782"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-blanco",
+      "name": "Chocolate blanco Nestlé Milkybar",
+      "category": "Desayuno",
+      "size": 100,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 100,
+          "label": "Chocolate blanco Nestlé Milkybar 100 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/241803"
+        }
+      ]
+    },
+    {
+      "id": "tonica-zero-schweppes",
+      "name": "Tónica Zero Schweppes",
+      "category": "Bebidas",
+      "size": 330,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 96,
+          "pack": 330,
+          "label": "Tónica zero Schweppes 330 ml",
+          "url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/56781"
+        }
+      ]
+    },
+    {
+      "id": "soja-texturizada-luengo",
+      "name": "Soja texturizada Luengo",
+      "category": "Despensa",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 269,
+          "pack": 200,
+          "label": "Soja texturizada Luengo 200 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/282304"
+        }
+      ]
+    },
+    {
+      "id": "placas-para-canelones-el-pavo",
+      "name": "Placas para canelones El Pavo",
+      "category": "Despensa",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 135,
+          "pack": 125,
+          "label": "Placas para canelones El pavo 125 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/lasana-y-canelones/p/45244"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-puro-valor-con-almendras-enteras",
+      "name": "Chocolate puro Valor con almendras enteras",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 495,
+          "pack": 250,
+          "label": "Chocolate puro con almendras enteras Valor 250 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/109821"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-con-leche-valor-almendras-enteras",
+      "name": "Chocolate con leche Valor almendras enteras",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 495,
+          "pack": 250,
+          "label": "Chocolate con leche con almendras enteras Valor 250 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/140040"
+        }
+      ]
+    },
+    {
+      "id": "patatas-guarnicion",
+      "name": "Patatas guarnición",
+      "category": "Fruta y verdura",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 1000,
+          "label": "Patatas de guarnición 1 Kg",
+          "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/20298"
+        }
+      ]
+    },
+    {
+      "id": "quitagrasas-kh-7",
+      "name": "Quitagrasas KH-7",
+      "category": "Limpieza y hogar",
+      "size": 780,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 370,
+          "pack": 780,
+          "label": "Quitagrasas KH-7 780 ml",
+          "url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/283410"
+        }
+      ]
+    },
+    {
+      "id": "masa-para-empanadillas-y-postres-buitoni",
+      "name": "Masa para empanadillas y postres Buitoni",
+      "category": "Refrigerados",
+      "size": 160,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:42:17+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 128,
+          "pack": 160,
+          "label": "Masa para empanadillas y postres Buitoni 160 g",
+          "url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/545"
+        }
+      ]
+    },
+    {
+      "id": "leche-semidesnatada-pascual",
+      "name": "Leche semidesnatada Pascual",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 135,
+          "pack": 1000,
+          "label": "Leche semidesnatada Pascual 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73677"
+        }
+      ]
+    },
+    {
+      "id": "leche-entera-pascual",
+      "name": "Leche entera Pascual",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 139,
+          "pack": 1000,
+          "label": "Leche entera Pascual 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73676"
+        }
+      ]
+    },
+    {
+      "id": "leche-desnatada-pascual",
+      "name": "Leche desnatada Pascual",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 129,
+          "pack": 1000,
+          "label": "Leche desnatada Pascual 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73678"
+        }
+      ]
+    },
+    {
+      "id": "leche-desnatada-calcio-pascual-movit",
+      "name": "Leche desnatada calcio Pascual Movit",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 159,
+          "pack": 1000,
+          "label": "Leche desnatada calcio Pascual Movit 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/104006"
+        }
+      ]
+    },
+    {
+      "id": "leche-semidesnatada-calcio-pascual-movit",
+      "name": "Leche semidesnatada calcio Pascual Movit",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 159,
+          "pack": 1000,
+          "label": "Leche semidesnatada calcio Pascual Movit 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/112295"
+        }
+      ]
+    },
+    {
+      "id": "bebida-de-almendras-alpro",
+      "name": "Bebida de almendras Alpro",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 219,
+          "pack": 1000,
+          "label": "Bebida de almendras Alpro 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/167442"
+        }
+      ]
+    },
+    {
+      "id": "bebida-de-soja-ligera-alpro",
+      "name": "Bebida de soja Ligera Alpro",
+      "category": "Lácteos y huevos",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 215,
+          "pack": 1000,
+          "label": "Bebida de soja Ligera Alpro 1 L",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/126349"
+        }
+      ]
+    },
+    {
+      "id": "mantequilla-ligera-sin-lactosa-asturiana",
+      "name": "Mantequilla ligera sin lactosa Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 425,
+          "pack": 250,
+          "label": "Mantequilla ligera sin lactosa Asturiana 250 g",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/216865"
+        }
+      ]
+    },
+    {
+      "id": "nata-para-montar-asturiana",
+      "name": "Nata para montar Asturiana",
+      "category": "Lácteos y huevos",
+      "size": 500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 271,
+          "pack": 500,
+          "label": "Nata para montar Asturiana 500 ml",
+          "url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/53765"
+        }
+      ]
+    },
+    {
+      "id": "pizza-prosciutto-dr-oetker-ristorante",
+      "name": "Pizza prosciutto Dr. Oetker Ristorante",
+      "category": "Refrigerados",
+      "size": 340,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 314,
+          "pack": 340,
+          "label": "Pizza prosciutto Dr. Oetker Ristorante 340 g",
+          "url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/183532"
+        }
+      ]
+    },
+    {
+      "id": "arroz-redondo-sabroz-brillante",
+      "name": "Arroz redondo Sabroz Brillante",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 279,
+          "pack": 1000,
+          "label": "Arroz redondo Sabroz Brillante 1 Kg",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/142599"
+        }
+      ]
+    },
+    {
+      "id": "tagliatelle-nido-garofalo",
+      "name": "Tagliatelle nido Garofalo",
+      "category": "Despensa",
+      "size": 500,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 500,
+          "label": "Tagliatelle nido Garofalo 500 g",
+          "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/188626"
+        }
+      ]
+    },
+    {
+      "id": "sofrito-de-tomate-y-cebolla-gallina-blanca",
+      "name": "Sofrito de tomate y cebolla Gallina Blanca",
+      "category": "Despensa",
+      "size": 325,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 245,
+          "pack": 325,
+          "label": "Sofrito de tomate y cebolla Gallina Blanca 325 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/85943"
+        }
+      ]
+    },
+    {
+      "id": "cocido-madrileno-litoral",
+      "name": "Cocido madrileño Litoral",
+      "category": "Despensa",
+      "size": 425,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 345,
+          "pack": 425,
+          "label": "Cocido madrileño Litoral 425 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/35226"
+        }
+      ]
+    },
+    {
+      "id": "aceite-de-girasol-koipe",
+      "name": "Aceite de girasol Koipe",
+      "category": "Despensa",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 285,
+          "pack": 1000,
+          "label": "Aceite de girasol Koipe 1 L",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/193"
+        }
+      ]
+    },
+    {
+      "id": "ketchup-heinz",
+      "name": "Ketchup Heinz",
+      "category": "Despensa",
+      "size": 700,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 395,
+          "pack": 700,
+          "label": "Ketchup Heinz 700 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/277454"
+        }
+      ]
+    },
+    {
+      "id": "salsa-cheddar-bacon-orlando",
+      "name": "Salsa cheddar bacon Orlando",
+      "category": "Despensa",
+      "size": 245,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 230,
+          "pack": 245,
+          "label": "Salsa cheddar bacon Orlando 245 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/302722"
+        }
+      ]
+    },
+    {
+      "id": "salsa-chimichurri-salsas-asturianas",
+      "name": "Salsa chimichurri Salsas Asturianas",
+      "category": "Despensa",
+      "size": 295,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 293,
+          "pack": 295,
+          "label": "Salsa chimichurri Salsas Asturianas 295 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/188047"
+        }
+      ]
+    },
+    {
+      "id": "salsa-barbacoa-hellmann-s",
+      "name": "Salsa barbacoa Hellmann's",
+      "category": "Despensa",
+      "size": 285,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 265,
+          "pack": 285,
+          "label": "Salsa barbacoa Hellmann's 285 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/188953"
+        }
+      ]
+    },
+    {
+      "id": "escamas-de-sal-marina-maldon",
+      "name": "Escamas de sal marina Maldon",
+      "category": "Despensa",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 339,
+          "pack": 125,
+          "label": "Escamas de sal marina Maldon 125 g",
+          "url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/169228"
+        }
+      ]
+    },
+    {
+      "id": "navajuelas-del-pacifico-al-natural-orbe",
+      "name": "Navajuelas del Pacífico al natural Orbe",
+      "category": "Despensa",
+      "size": 63,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 239,
+          "pack": 63,
+          "label": "Navajuelas del Pacífico al natural Orbe 63 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/310535"
+        }
+      ]
+    },
+    {
+      "id": "sopa-de-pollo-con-maravilla-gallina-blanca",
+      "name": "Sopa de pollo con maravilla Gallina Blanca",
+      "category": "Despensa",
+      "size": 85,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 89,
+          "pack": 85,
+          "label": "Sopa de pollo con maravilla Gallina Blanca 85 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/1767"
+        }
+      ]
+    },
+    {
+      "id": "sopa-de-ave-con-fideos-gallina-blanca",
+      "name": "Sopa de ave con fideos Gallina Blanca",
+      "category": "Despensa",
+      "size": 76,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 89,
+          "pack": 76,
+          "label": "Sopa de ave con fideos Gallina Blanca 76 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/525"
+        }
+      ]
+    },
+    {
+      "id": "sopa-de-verduras-gallina-blanca",
+      "name": "Sopa de verduras Gallina Blanca",
+      "category": "Despensa",
+      "size": 51,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 90,
+          "pack": 51,
+          "label": "Sopa de verduras Gallina Blanca 51 g",
+          "url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/1459"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-saimaza",
+      "name": "Café molido mezcla Saimaza",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 419,
+          "pack": 250,
+          "label": "Café molido mezcla Saimaza 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/245"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-marcilla",
+      "name": "Café molido mezcla Marcilla",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 445,
+          "pack": 250,
+          "label": "Café molido mezcla Marcilla 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/161808"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-descafeinado-marcilla",
+      "name": "Café molido mezcla descafeinado Marcilla",
+      "category": "Desayuno",
+      "size": 200,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 489,
+          "pack": 200,
+          "label": "Café molido mezcla descafeinado Marcilla 200 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/207234"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-la-estrella",
+      "name": "Café molido mezcla La Estrella",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 389,
+          "pack": 250,
+          "label": "Café molido mezcla La Estrella 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/70573"
+        }
+      ]
+    },
+    {
+      "id": "cafe-molido-mezcla-creme-express-marcilla",
+      "name": "Café molido mezcla créme express Marcilla",
+      "category": "Desayuno",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 520,
+          "pack": 250,
+          "label": "Café molido mezcla créme express Marcilla 250 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/43193"
+        }
+      ]
+    },
+    {
+      "id": "cereales-solubles-eko",
+      "name": "Cereales solubles Eko",
+      "category": "Desayuno",
+      "size": 150,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 365,
+          "pack": 150,
+          "label": "Cereales solubles Eko 150 g",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/206"
+        }
+      ]
+    },
+    {
+      "id": "manzanilla-hornimans",
+      "name": "Manzanilla Hornimans",
+      "category": "Desayuno",
+      "size": 25,
+      "unit": "ud",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 229,
+          "pack": 25,
+          "label": "Manzanilla Hornimans 25 unidades",
+          "url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/154327"
+        }
+      ]
+    },
+    {
+      "id": "caramelo-liquido-royal",
+      "name": "Caramelo líquido Royal",
+      "category": "Desayuno",
+      "size": 400,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 305,
+          "pack": 400,
+          "label": "Caramelo líquido Royal 400 g",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/1169"
+        }
+      ]
+    },
+    {
+      "id": "colorantes-alimentarios-dr-oetker",
+      "name": "Colorantes alimentarios Dr. Oetker",
+      "category": "Desayuno",
+      "size": 40,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 389,
+          "pack": 40,
+          "label": "Colorantes alimentarios Dr. Oetker 40 g",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/147899"
+        }
+      ]
+    },
+    {
+      "id": "gelatina-de-fresa-royal",
+      "name": "Gelatina de fresa Royal",
+      "category": "Desayuno",
+      "size": 114,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 293,
+          "pack": 114,
+          "label": "Gelatina de fresa Royal 114 g",
+          "url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/262260"
+        }
+      ]
+    },
+    {
+      "id": "tortitas-de-maiz-bicentury",
+      "name": "Tortitas de maíz Bicentury",
+      "category": "Desayuno",
+      "size": 130,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 185,
+          "pack": 130,
+          "label": "Tortitas de maíz Bicentury 130 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/84027"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-de-melocoton-diet-la-vieja-fabrica",
+      "name": "Mermelada de melocotón diet La Vieja Fábrica",
+      "category": "Desayuno",
+      "size": 280,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 280,
+          "label": "Mermelada de melocotón diet La Vieja Fábrica 280 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/232314"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-de-naranja-amarga-diet-la-vieja-fabrica",
+      "name": "Mermelada de naranja amarga diet La Vieja Fábrica",
+      "category": "Desayuno",
+      "size": 290,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 290,
+          "label": "Mermelada de naranja amarga diet La Vieja Fábrica 290 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/181197"
+        }
+      ]
+    },
+    {
+      "id": "mermelada-de-frambuesa-diet-la-vieja-fabrica",
+      "name": "Mermelada de frambuesa diet La Vieja Fábrica",
+      "category": "Desayuno",
+      "size": 280,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 325,
+          "pack": 280,
+          "label": "Mermelada de frambuesa diet La Vieja Fábrica 280 g",
+          "url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/229936"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-con-leche-milka",
+      "name": "Chocolate con leche Milka",
+      "category": "Desayuno",
+      "size": 125,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 189,
+          "pack": 125,
+          "label": "Chocolate con leche Milka 125 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/66565"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-con-leche-bubbly-milka",
+      "name": "Chocolate con leche bubbly Milka",
+      "category": "Desayuno",
+      "size": 90,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 90,
+          "label": "Chocolate con leche bubbly Milka 90 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/55979"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-negro-70-cacao-nestle",
+      "name": "Chocolate negro 70% cacao Nestlé",
+      "category": "Desayuno",
+      "size": 120,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 369,
+          "pack": 120,
+          "label": "Chocolate negro 70% cacao Nestlé 120 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/219060"
+        }
+      ]
+    },
+    {
+      "id": "crema-de-cacao-con-avellanas-original-nocilla",
+      "name": "Crema de cacao con avellanas original Nocilla",
+      "category": "Desayuno",
+      "size": 360,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 399,
+          "pack": 360,
+          "label": "Crema de cacao con avellanas original Nocilla 360 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/101751"
+        }
+      ]
+    },
+    {
+      "id": "caramelos-de-eucalipto-pictolin",
+      "name": "Caramelos de eucalipto Pictolin",
+      "category": "Desayuno",
+      "size": 300,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 259,
+          "pack": 300,
+          "label": "Caramelos de eucalipto Pictolin 300 g",
+          "url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/149699"
+        }
+      ]
+    },
+    {
+      "id": "ensaladilla-de-cangrejo-ensalandia",
+      "name": "Ensaladilla de cangrejo Ensalandia",
+      "category": "Refrigerados",
+      "size": 250,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 199,
+          "pack": 250,
+          "label": "Ensaladilla de cangrejo Ensalandia 250 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/189920"
+        }
+      ]
+    },
+    {
+      "id": "callos-a-la-madrilena-litoral",
+      "name": "Callos a la madrileña Litoral",
+      "category": "Despensa",
+      "size": 370,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 519,
+          "pack": 370,
+          "label": "Callos a la madrileña Litoral 370 g",
+          "url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/46587"
+        }
+      ]
+    },
+    {
+      "id": "pipas-tostadas-con-lena-manzanares",
+      "name": "Pipas tostadas con leña Manzanares",
+      "category": "Despensa",
+      "size": 360,
+      "unit": "g",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 299,
+          "pack": 360,
+          "label": "Pipas tostadas con leña Manzanares 360 g",
+          "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/297836"
+        }
+      ]
+    },
+    {
+      "id": "kombucha-con-jengibre-y-limon-komvida",
+      "name": "Kombucha con jengibre y limón Komvida",
+      "category": "Bebidas",
+      "size": 250,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 278,
+          "pack": 250,
+          "label": "Kombucha con jengibre y limón Komvida 250 ml",
+          "url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/277589"
+        }
+      ]
+    },
+    {
+      "id": "kombucha-con-frutos-rojos-komvida",
+      "name": "Kombucha con frutos rojos Komvida",
+      "category": "Bebidas",
+      "size": 250,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 265,
+          "pack": 250,
+          "label": "Kombucha con frutos rojos Komvida 250 ml",
+          "url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/277590"
+        }
+      ]
+    },
+    {
+      "id": "nectar-de-naranja-granini",
+      "name": "Néctar de naranja Granini",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 325,
+          "pack": 1000,
+          "label": "Néctar de naranja Granini 1 L",
+          "url": "https://www.dia.es/zumos/naranja/p/48631"
+        }
+      ]
+    },
+    {
+      "id": "bebida-de-zumo-de-melocoton-granini",
+      "name": "Bebida de zumo de melocotón Granini",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 309,
+          "pack": 1000,
+          "label": "Bebida de zumo de melocotón Granini 1 L",
+          "url": "https://www.dia.es/zumos/melocoton-y-pina/p/50613"
+        }
+      ]
+    },
+    {
+      "id": "nectar-pina-granini",
+      "name": "Néctar piña Granini",
+      "category": "Bebidas",
+      "size": 1000,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 314,
+          "pack": 1000,
+          "label": "Néctar piña Granini 1 L",
+          "url": "https://www.dia.es/zumos/melocoton-y-pina/p/50614"
+        }
+      ]
+    },
+    {
+      "id": "nectar-de-maracuya-don-simon",
+      "name": "Néctar de maracuyá Don Simón",
+      "category": "Bebidas",
+      "size": 1500,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 245,
+          "pack": 1500,
+          "label": "Néctar de maracuyá Don Simón 1,5 L",
+          "url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/188533"
+        }
+      ]
+    },
+    {
+      "id": "limpiador-en-crema-cif",
+      "name": "Limpiador en crema Cif",
+      "category": "Limpieza y hogar",
+      "size": 750,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 314,
+          "pack": 750,
+          "label": "Limpiador en crema Cif 750 ml",
+          "url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/48317"
+        }
+      ]
+    },
+    {
+      "id": "champu-clasico-h-s",
+      "name": "Champú clásico H&S",
+      "category": "Higiene",
+      "size": 800,
+      "unit": "ml",
+      "origin": "catalog",
+      "updated": "2026-12-29T13:47:59+00:00",
+      "offers": [
+        {
+          "storeId": "dia",
+          "price": 899,
+          "pack": 800,
+          "label": "Champú clásico H&S 800 ml",
+          "url": "https://www.dia.es/cabello-y-belleza/champu/p/301747"
+        }
+      ]
+    }
+  ]
+}
