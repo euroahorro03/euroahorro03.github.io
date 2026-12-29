@@ -1,0 +1,60 @@
+name: Histórico de precios
+on:
+  schedule:
+    - cron: '37 19 * * *'
+  workflow_dispatch:
+    inputs:
+      check:
+        description: Verificar el último archivo sin publicar
+        required: true
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+concurrency:
+  group: precios-diarios
+  cancel-in-progress: false
+
+jobs:
+  registrar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: precios
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=:all: --disable-pip-version-check duckdb==1.4.5
+      - name: Verificar o guardar
+        id: capture
+        env:
+          CHECK: ${{ inputs.check }}
+        run: |
+          if [ "$CHECK" = true ]; then
+            python -B record.py --check
+          else
+            rc=0
+            python -B record.py || rc=$?
+            if [ "$rc" != "0" ] && [ "$rc" != "2" ]; then exit "$rc"; fi
+            echo "partial=$rc" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Conservar únicamente el histórico comprobado
+        if: ${{ !inputs.check }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- historial.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Observaciones $(date -u +%F)" -- historial.json
+          git -c credential.helper= -c credential.helper='!gh auth git-credential' push origin HEAD:refs/heads/precios
+      - name: Señalar fuentes incompletas
+        if: steps.capture.outputs.partial == '2'
+        run: |
+          echo "::error::Faltan datos de una o más fuentes. Revisar la captura."
+          exit 1
