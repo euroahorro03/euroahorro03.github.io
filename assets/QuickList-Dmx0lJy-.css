@@ -1,0 +1,1 @@
+.quick-list textarea.field{resize:vertical;height:auto;min-height:130px;padding:13px;font-size:16px;line-height:1.55}.quick-line{border-top:1px solid var(--line);gap:7px;min-width:0;padding-top:12px;display:grid}.quick-line .row{min-width:0}.quick-line .quantity{flex:none}.quick-list .quick-line .field{max-width:100%;font-size:14px}.quick-list .seg button{min-width:28px}
